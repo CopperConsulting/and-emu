@@ -8,7 +8,7 @@
 > JustPlay's published terms. Anything that could not be verified is
 > flagged **UNVERIFIED** — do not invent a value for it.
 >
-> **Owner:** Derek Williams, Copper Consulting Agency, Baton Rouge, LA.
+> **Owner:** Copper Consulting Agency, Baton Rouge, LA.
 > **Date:** Dec 2, 2026. **Repo:** `CopperConsulting/and-emu` (private).
 > **Goal:** a Podman-based Android emulator on the owner's own computer
 > that plays the reward game Ball Bounce through the JustPlay app, with

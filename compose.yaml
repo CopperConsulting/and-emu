@@ -1,0 +1,65 @@
+# Podman Compose — emulator + automation.
+# Run with: podman compose up -d   (podman-compose or `podman compose`)
+# Also quadlet-compatible: see quadlet/ for the equivalent .container files.
+#
+# Config lives HERE and in .env — see .env.example. All values below are
+# ${PLACEHOLDER} references; the real values go in a local .env file that
+# is gitignored. NO real secret is in this file or anywhere in this repo.
+# The emulator needs --privileged and /dev/kvm. That is required by the
+# upstream image; without KVM it falls back to software rendering and is
+# unusably slow. See README.md "Host requirements".
+
+services:
+  emulator:
+    image: docker.io/budtmo/docker-android:emulator_11.0
+    container_name: android-emulator
+    privileged: true
+    devices:
+      - /dev/kvm:/dev/kvm
+    env_file:
+      - .env
+    environment:
+      EMULATOR_DEVICE: "${EMULATOR_DEVICE:-Samsung Galaxy S10}"
+      WEB_VNC: "true"
+      # VNC password comes from .env (VNC_PASSWORD). Do not hard-code it here.
+      VNC_PASSWORD: "${VNC_PASSWORD:-}"
+    ports:
+      - "127.0.0.1:6080:6080"   # noVNC — watch the screen in a browser
+      - "127.0.0.1:5555:5555"   # ADB
+      - "127.0.0.1:5554:5554"   # emulator console
+      - "127.0.0.1:5900:5900"   # native VNC (optional)
+      # Appium is only in the _appium image variant. If you switch to
+      # budtmo/docker-android:emulator_11.0_appium, uncomment:
+      # - "127.0.0.1:4723:4723"
+    volumes:
+      - emulator-data:/data
+    restart: "no"
+
+  automation:
+    build:
+      context: .
+      dockerfile: Containerfile
+    container_name: game-automation
+    depends_on:
+      - emulator
+    env_file:
+      - .env
+    environment:
+      ADB_HOST: emulator
+      ADB_PORT: "5555"
+      GAME_PACKAGE: "${GAME_PACKAGE:-}"
+      SESSION_MINUTES: "${SESSION_MINUTES:-30}"
+      # TypeSafe AI / JEV API key — placeholder only. The real key goes in
+      # the local .env file (TYPESAFE_API_KEY=...), which is gitignored.
+      # A Podman secret at /run/secrets/typesafe_api_key is also accepted
+      # by the code; .env is the default path documented in README.md.
+      TYPESAFE_API_KEY: "${TYPESAFE_API_KEY:-}"
+    volumes:
+      - ./data:/app/data
+    # No ports. It only talks to the emulator over ADB, and to
+    # https://api.typesafe.ai over HTTPS.
+    profiles:
+      - automation
+
+volumes:
+  emulator-data:

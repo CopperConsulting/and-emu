@@ -1,0 +1,36 @@
+# Quadlet equivalent of the emulator service in compose.yaml.
+# Install (on a Linux host with Podman + quadlet):
+#   mkdir -p ~/.config/containers/systemd/
+#   cp quadlet/*.container quadlet/*.network quadlet/*.volume ~/.config/containers/systemd/
+#   cp .env.example ~/.config/containers/systemd/android-emulator-games.env
+#   # edit that .env copy with your real values (it stays on the machine)
+#   systemctl --user daemon-reload
+#   systemctl --user start android-emulator
+#   systemctl --user start game-automation
+# Quadlet files are generated from compose.yaml; if they disagree, the
+# compose.yaml is the source of truth. Untested on Derek's hardware.
+[Unit]
+Description=Android emulator (budtmo/docker-android) for reward games
+After=network-online.target
+Wants=network-online.target
+
+[Container]
+Image=docker.io/budtmo/docker-android:emulator_11.0
+ContainerName=android-emulator
+EnvironmentFile=%h/.config/containers/systemd/android-emulator-games.env
+Environment=EMULATOR_DEVICE=Samsung Galaxy S10
+Environment=WEB_VNC=true
+PublishPort=127.0.0.1:6080:6080
+PublishPort=127.0.0.1:5555:5555
+PublishPort=127.0.0.1:5554:5554
+PublishPort=127.0.0.1:5900:5900
+Volume=emulator-data.volume:/data
+Network=games.network
+# Required by the upstream image: privileged + KVM passthrough.
+PodmanArgs=--privileged --device=/dev/kvm
+
+[Service]
+Restart=no
+
+[Install]
+WantedBy=default.target

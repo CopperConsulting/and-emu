@@ -1,0 +1,3 @@
+[Network]
+# Shared Podman network so the automation container reaches the emulator
+# by name (ADB_HOST=android-emulator) instead of by IP.

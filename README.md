@@ -1,5 +1,5 @@
 # Android Emulator Games — Podman Automated Build
-## Track for Derek Williams — Dec 2, 2026
+## Track for Copper Consulting Agency — Dec 2, 2026
 
 Podman-based, automated Android emulator on **your own computer** (not Muse's
 cloud browser), for playing ad-supported reward games. This is a scaffold:
@@ -44,7 +44,7 @@ Read that file in order before touching the emulator.
   tap-hold-swipe to aim, release to shoot — a drag, not a tap.
 - **Two emails, keep separate:**
   - JustPlay login: **betteryourweb@gmail.com**
-  - PayPal payout: **bayouasset@gmail.com** — entered by Derek in the
+  - PayPal payout: **bayouasset@gmail.com** — entered by the owner in the
     JustPlay app at cash-out only. Never the login, never typed by
     automation. No password for either is anywhere in this repo.
 - **Earning path matters:** Ball Bounce must be launched **from inside
@@ -56,7 +56,7 @@ Read that file in order before touching the emulator.
   exact questions in `docs/JUSTPLAY.md` §5.2; shots are swipes from
   the launcher to the aim point (confidence ≥ 0.70 or stop); ads are
   closed only via a confident Box hit on the X.
-- **First cash-out needs Derek's face scan** (if asked) — it cannot be
+- **First cash-out needs the owner's face scan** (if asked) — it cannot be
   automated, and an emulator with no camera may fail it. Do the first
   cash-out on a real device if it does.
 
@@ -111,7 +111,7 @@ testing your own apps.
   through, so the emulator falls back to software rendering (TCG) and is
   extremely slow, or fails to boot. On Windows/macOS, run a Linux VM
   (Ubuntu 22.04+) with nested virtualization enabled, and run Podman inside
-  that VM. Derek has three computers — pick the one that can run Linux, or
+  that VM. the owner has three computers — pick the one that can run Linux, or
   install Ubuntu in a VM on one of them.
 - **CPU:** Intel VT-x (`vmx`) or AMD-V (`svm`), enabled in BIOS/UEFI.
   Check: `grep -E 'vmx|svm' /proc/cpuinfo` — if it prints nothing, stop.
@@ -184,7 +184,7 @@ android-emulator-games/
 ## The brain: TypeSafe AI — JEV (J-E-V)
 
 Correction, Dec 2, 2026: "typesafes" is **not** TypeScript type-safety.
-It is **TypeSafe AI, which hosts JEV (spelled J-E-V)**. Derek has a JEV
+It is **TypeSafe AI, which hosts JEV (spelled J-E-V)**. the owner has a JEV
 account with TypeSafe AI and a JEV API key. The key is never asked for in
 chat and never goes in any file here — see "API key handling" below.
 
@@ -217,7 +217,7 @@ How JEV plays the games (see `docs/TYPESAFE.md` for the full design):
   happens in code. That is exactly what a game screen needs.
 
 What "Dev" means: no product called "Dev" was found in TypeSafe's public
-docs. "Dev" here means Derek's **developer account** on TypeSafe AI
+docs. "Dev" here means the owner's **developer account** on TypeSafe AI
 (console.typesafe.ai) — the account that holds his JEV API key. If
 TypeSafe later names a product "Dev", that sentence should be corrected
 against their docs.
@@ -279,7 +279,7 @@ podman compose run --rm automation npm run check-typesafe
 #    (com.justplay.app) and Ball Bounce (com.gimica.ballbounce) from
 #    Play, sign into JustPlay with betteryourweb@gmail.com, launch Ball
 #    Bounce FROM inside JustPlay, play ~15 min by hand, confirm coins
-#    post. PayPal email bayouasset@gmail.com is entered by Derek in the
+#    post. PayPal email bayouasset@gmail.com is entered by the owner in the
 #    app at cash-out only.
 
 # 6. Only then, run the automation for one short session:

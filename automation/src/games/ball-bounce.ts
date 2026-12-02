@@ -12,9 +12,9 @@
  *   That is a DRAG, not a tap — see shootBallBounce() below. Reviews
  *   also report ads roughly every 45 seconds.
  *
- * Two emails — keep separate (Derek, Dec 2, 2026):
+ * Two emails — keep separate (the owner, Dec 2, 2026):
  * - JustPlay login: betteryourweb@gmail.com
- * - PayPal payout: bayouasset@gmail.com (entered by Derek in JustPlay
+ * - PayPal payout: bayouasset@gmail.com (entered by the owner in JustPlay
  *   at cash-out only; never typed by automation, never the login).
  * No password for either email is anywhere in this repo.
  *

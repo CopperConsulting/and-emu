@@ -1,0 +1,13 @@
+# Secrets and local state — never commit these.
+.env
+.env.local
+data/
+emulator-data/
+*.log
+# Build outputs and dependencies.
+automation/dist/
+automation/node_modules/
+node_modules/
+# Podman / OS artefacts.
+.DS_Store
+Thumbs.db

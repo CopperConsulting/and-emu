@@ -65,7 +65,7 @@ isolation against the same state. Adding questions barely changes response time.
 - 64k tokens of context per request; limits reported as 100K tokens/sec and
   80 requests/sec, adjusted dynamically. Text input only, plus images via assets.
 - New accounts no longer get free credits (per a Sep 30, 2026 review of the
-  docs). Billing is on Derek's TypeSafe account; every call in this scaffold
+  docs). Billing is on the owner's TypeSafe account; every call in this scaffold
   logs its `input_tokens` to `data/earnings.jsonl` so spend is visible.
 
 ## SDKs
@@ -108,7 +108,7 @@ running long sessions.
 
 ## API key handling
 
-- Derek has a JEV account with TypeSafe AI and a JEV API key. The key is
+- the owner has a JEV account with TypeSafe AI and a JEV API key. The key is
   **never** asked for in chat and **never** put in any file in this repo.
 - Supply it in the local `.env` file on each machine:
   ```bash
@@ -132,13 +132,13 @@ running long sessions.
 ## What is still unclear (said plainly)
 
 - **"Dev":** no product called "Dev" appears in TypeSafe's public docs.
-  Treated here as Derek's developer account on console.typesafe.ai. If
+  Treated here as the owner's developer account on console.typesafe.ai. If
   TypeSafe names a product "Dev", correct this doc against their docs.
 - **Image token cost:** TypeSafe publishes the per-token price but not a
   per-screenshot token count for Box/image calls. The scaffold logs every
   call's `input_tokens`, so measure one session before budgeting.
 - **Rate limits / free tier:** reported limits are still changing in early
-  access; the console is the source of truth for Derek's account.
+  access; the console is the source of truth for the owner's account.
 - **Model version:** `jev-latest` resolves to the current release
   (jev-1.13.0 in Oct–Nov 2026 reviews). Pin a version only if the console
   offers one; do not invent a version string.

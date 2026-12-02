@@ -1,10 +1,10 @@
 # JustPlay + Ball Bounce — intricate, precise plan & automation spec
-## AND-EMU track — Derek Williams, Dec 2, 2026
+## AND-EMU track — Copper Consulting Agency, Dec 2, 2026
 
 > This is the precise, step-by-step guide for the JustPlay + Ball Bounce
 > track. Read it in order. Nothing in this repo installs JustPlay, signs
-> into JustPlay, or enters a PayPal email — those steps happen on Derek's
-> own computer, in the emulator, by Derek himself. Muse cannot do them
+> into JustPlay, or enters a PayPal email — those steps happen on the owner's
+> own computer, in the emulator, by the owner himself. Muse cannot do them
 > for him from here.
 
 ## 0. The two emails — keep them separate, do not mix them up
@@ -15,10 +15,10 @@
 | PayPal payout | bayouasset@gmail.com | Entered in JustPlay only at cash-out, as the PayPal account email | Never as the JustPlay login |
 
 - No password for either email is in this repo, in any file, or in any
-  chat message. If a sign-in asks for a password, Derek enters it himself
+  chat message. If a sign-in asks for a password, the owner enters it himself
   in the emulator screen (or via the Secure Vault on his own device).
 - The PayPal email is entered **in the JustPlay app, at cash-out time,
-  by Derek**. It is not pre-filled anywhere by automation, and the
+  by the owner**. It is not pre-filled anywhere by automation, and the
   automation never types an email address or a password.
 
 ## 1. What JustPlay is (researched Dec 2, 2026)
@@ -36,7 +36,7 @@
   matched charity donation.
 - **No registration to start:** per independent reviews, you do not
   create a JustPlay account to play; your account is bound to the
-  device/install. You verify identity when you cash out. Derek's
+  device/install. You verify identity when you cash out. the owner's
   instruction is to sign in with **betteryourweb@gmail.com** — do that
   if/when the app offers a Google sign-in; do not create a second
   account under the PayPal email.
@@ -94,7 +94,7 @@ the final authority on the day.
    screen as the truth on the day.
 3. **PayPal:** at cash-out you choose PayPal and give the email address
    of your PayPal account — here, **bayouasset@gmail.com**, entered by
-   Derek in the app. Payouts are usually processed immediately; the
+   the owner in the app. Payouts are usually processed immediately; the
    terms allow up to **5 business days** (Berlin time), longer if the
    payment provider is delayed. JustPlay's help says PayPal money
    "should be visible on your PayPal balance within just a moment!"
@@ -103,7 +103,7 @@ the final authority on the day.
       particularly on your first redemption, to verify you are a real
       person. Face-scan data is kept up to 4 months (photo up to
       1 month). **This cannot be automated and cannot be done by Muse:
-      it is Derek's face, on Derek's device, in the app.** If the
+      it is the owner's face, on the owner's device, in the app.** If the
       emulator has no camera, the face scan may fail — that is a
       known blocker; do the first cash-out on a real device if it does.
    b. **3-hour activity requirement:** the terms allow JustPlay to
@@ -118,7 +118,7 @@ the final authority on the day.
    donation option is matched by JustPlay. Not used in this track —
    PayPal only.
 
-## 4. Precise setup — step by step, on Derek's computer
+## 4. Precise setup — step by step, on the owner's computer
 
 Prerequisites: the emulator is built and booted (`./scripts/up.sh`,
 screen at http://localhost:6080), Play Store works in the emulator,
@@ -146,7 +146,7 @@ Do **one session manually first** before any automation.
 4. **Do not launch Ball Bounce from the home screen to earn coins.**
    JustPlay only credits play that starts inside JustPlay (see §5).
 
-### Step 3 — Open JustPlay, sign in (Derek, in the app)
+### Step 3 — Open JustPlay, sign in (the owner, in the app)
 
 1. Open **JustPlay** from the emulator home screen / app drawer.
 2. Complete any first-run screens (age confirmation — JustPlay terms
@@ -176,7 +176,7 @@ Do **one session manually first** before any automation.
    not certified" message, or the coin balance never moves. Those are
    emulator blocks — automating further will not fix them.
 
-### Step 5 — Set the PayPal email in JustPlay (Derek, at cash-out)
+### Step 5 — Set the PayPal email in JustPlay (the owner, at cash-out)
 
 Do this **only when you are ready to cash out** (after a 3-hour
 cash-out period has passed and you have 3 hours of play logged, per §3).

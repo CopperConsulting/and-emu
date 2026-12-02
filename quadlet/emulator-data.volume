@@ -1,0 +1,2 @@
+[Volume]
+# Persistent emulator data (/data inside the container).

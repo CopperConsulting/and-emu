@@ -8,7 +8,7 @@
 #   systemctl --user start android-emulator
 #   systemctl --user start game-automation
 # Quadlet files are generated from compose.yaml; if they disagree, the
-# compose.yaml is the source of truth. Untested on Derek's hardware.
+# compose.yaml is the source of truth. Untested on the owner's hardware.
 [Unit]
 Description=Android emulator (budtmo/docker-android) for reward games
 After=network-online.target

@@ -1,1 +1,307 @@
-IyBBbmRyb2lkIEVtdWxhdG9yIEdhbWVzIOKAlCBQb2RtYW4gQXV0b21hdGVkIEJ1aWxkCiMjIFRyYWNrIGZvciBEZXJlayBXaWxsaWFtcyDigJQgRGVjIDIsIDIwMjYKClBvZG1hbi1iYXNlZCwgYXV0b21hdGVkIEFuZHJvaWQgZW11bGF0b3Igb24gKip5b3VyIG93biBjb21wdXRlcioqIChub3QgTXVzZSdzCmNsb3VkIGJyb3dzZXIpLCBmb3IgcGxheWluZyBhZC1zdXBwb3J0ZWQgcmV3YXJkIGdhbWVzLiBUaGlzIGlzIGEgc2NhZmZvbGQ6CmZpbGVzIGFyZSB3cml0dGVuIGFuZCBzdHJ1Y3R1cmVkLCAqKm5vdCB0ZXN0ZWQgb24geW91ciBoYXJkd2FyZSoqLiBOb3RoaW5nCmhlcmUgaGFzIGJlZW4gcnVuIG9uIGFueSBvZiB5b3VyIHRocmVlIGNvbXB1dGVycy4KCiMjIEdldCBpdCBmcm9tIEdpdEh1YiAob24gYW55IG9mIHlvdXIgY29tcHV0ZXJzKQoKVGhpcyBzY2FmZm9sZCBpcyBwcmVwYXJlZCBhcyBhIEdpdEh1YiByZXBvIHNvIGl0IGNhbiBiZSBwdWxsZWQgb24geW91cgpkZXNrdG9wIGFuZCBsYXB0b3BzIGFzIG5lZWRlZC4gKipOb3RoaW5nIGhhcyBiZWVuIHB1c2hlZCB5ZXQqKiDigJQgcHVzaGluZwpoYXBwZW5zIG9ubHkgd2hlbiB5b3Ugc2F5IHNvIChgLi9zY3JpcHRzL3B1Ymxpc2guc2ggPHJlcG8tdXJsPmApLgoKYGBgYmFzaAojIE9uIGVhY2ggbWFjaGluZSAoTGludXggaG9zdCAvIExpbnV4IFZNIOKAlCBzZWUgIkhvc3QgcmVxdWlyZW1lbnRzIiBiZWxvdyk6CmdpdCBjbG9uZSBodHRwczovL2dpdGh1Yi5jb20vPG93bmVyPi88cmVwbz4uZ2l0CmNkIDxyZXBvPgpjcCAuZW52LmV4YW1wbGUgLmVudgojIEVkaXQgLmVudiBvbiBUSEFUIG1hY2hpbmU6IEdBTUVfUEFDS0FHRSwgVk5DX1BBU1NXT1JELCBUWVBFU0FGRV9BUElfS0VZLgojIC5lbnYgaXMgZ2l0aWdub3JlZCDigJQgaXQgbmV2ZXIgbGVhdmVzIHRoYXQgbWFjaGluZS4KcG9kbWFuIGNvbXBvc2UgdXAgLWQgICAgICAgICMgc3RhcnRzIHRoZSBlbXVsYXRvciAoYXV0b21hdGlvbiBydW5zIG9uIGRlbWFuZCkKIyBvciwgZm9yIHN5c3RlbWQvcXVhZGxldCBpbnN0ZWFkIG9mIGNvbXBvc2U6IHNlZSBxdWFkbGV0LyBpbiB0aGlzIHJlcG8uCmBgYAoKQ29uZmlnIGxpdmVzIGluIGBjb21wb3NlLnlhbWxgIChwb3J0cywgZGV2aWNlLCBpbWFnZSwgZW52IG5hbWVzKSBhbmQgaW4KYC5lbnZgICh2YWx1ZXMpLiBTZWNyZXRzIGxpdmUgT05MWSBpbiB0aGUgbG9jYWwgYC5lbnZgLiBUaGUgY29tcG9zZSBmaWxlCmNvbnRhaW5zIHBsYWNlaG9sZGVyIG5hbWVzIG9ubHkg4oCUIGdyZXAgaXQgZm9yIGBUWVBFU0FGRV9BUElfS0VZYCBhbmQgeW91CndpbGwgZmluZCBgJHtUWVBFU0FGRV9BUElfS0VZOi19YCwgbmV2ZXIgYSByZWFsIGtleS4KCiMjIEp1c3RQbGF5ICsgQmFsbCBCb3VuY2Ug4oCUIHRoZSBmaXJzdCByZWFsIGdhbWUgdHJhY2sKCkZ1bGwgaW50cmljYXRlIGd1aWRlOiBbZG9jcy9KVVNUUExBWS5tZF0oc2FuZGJveDovL3dvcmtzcGFjZS9hbmRyb2lkLWVtdWxhdG9yLWdhbWVzL2RvY3MvSlVTVFBMQVkubWQpLgpSZWFkIHRoYXQgZmlsZSBpbiBvcmRlciBiZWZvcmUgdG91Y2hpbmcgdGhlIGVtdWxhdG9yLgoKLSAqKkp1c3RQbGF5KiogKGBjb20uanVzdHBsYXkuYXBwYCwgSnVzdFBsYXkgR21iSCk6IGxveWFsdHkgaHViLCAzMCsKICBnYW1lcywgY29pbnMgY29udmVydCB0byBjYXNoIGV2ZXJ5IDMgaG91cnMsIFBheVBhbCAvIGdpZnQgY2FyZHMgLwogIGRvbmF0aW9uLiBVc3VhbGx5IG5vIG1pbmltdW0gcGF5b3V0OyB0ZXJtcyBhbGxvdyBhIDMtaG91ciBnYW1lcGxheQogIHJlcXVpcmVtZW50IGFuZCBhIGZhY2Ugc2NhbiBvbiBmaXJzdCBjYXNoLW91dC4gUmVhbGlzdGljIHBheQogICQx4oCTJDIvZGF5LCA4KyBob3VycyBmb3IgJDLigJMkMy4KLSAqKkJhbGwgQm91bmNlKiogKGBjb20uZ2ltaWNhLmJhbGxib3VuY2VgLCBHaW1pY2EgR21iSCk6IGJyaWNrLWJyZWFrZXIKICBmZWF0dXJlZCBpbiBKdXN0UGxheS4gQWltLCBzaG9vdCBhIHZvbGxleSwgZGVzdHJveSBudW1iZXJlZCBibG9ja3MsCiAgY29sbGVjdCB3aGl0ZSBib251cyBiYWxscyB0byBncm93IHRoZSB2b2xsZXkuIENvbnRyb2xzIGFyZQogIHRhcC1ob2xkLXN3aXBlIHRvIGFpbSwgcmVsZWFzZSB0byBzaG9vdCDigJQgYSBkcmFnLCBub3QgYSB0YXAuCi0gKipUd28gZW1haWxzLCBrZWVwIHNlcGFyYXRlOioqCiAgLSBKdXN0UGxheSBsb2dpbjogKipiZXR0ZXJ5b3Vyd2ViQGdtYWlsLmNvbSoqCiAgLSBQYXlQYWwgcGF5b3V0OiAqKmJheW91YXNzZXRAZ21haWwuY29tKiog4oCUIGVudGVyZWQgYnkgRGVyZWsgaW4gdGhlCiAgICBKdXN0UGxheSBhcHAgYXQgY2FzaC1vdXQgb25seS4gTmV2ZXIgdGhlIGxvZ2luLCBuZXZlciB0eXBlZCBieQogICAgYXV0b21hdGlvbi4gTm8gcGFzc3dvcmQgZm9yIGVpdGhlciBpcyBhbnl3aGVyZSBpbiB0aGlzIHJlcG8uCi0gKipFYXJuaW5nIHBhdGggbWF0dGVyczoqKiBCYWxsIEJvdW5jZSBtdXN0IGJlIGxhdW5jaGVkICoqZnJvbSBpbnNpZGUKICBKdXN0UGxheSoqIOKAlCBsYXVuY2hpbmcgaXQgZGlyZWN0bHkgZnJvbSB0aGUgaG9tZSBzY3JlZW4gcGxheXMgdGhlCiAgZ2FtZSBidXQgbWF5IGVhcm4gbm8gSnVzdFBsYXkgY29pbnMuIExhdW5jaCBKdXN0UGxheSwgdGFwIEJhbGwKICBCb3VuY2UsIHRoZW4gYXV0b21hdGUuCi0gKipBdXRvbWF0aW9uOioqIGBhdXRvbWF0aW9uL3NyYy9nYW1lcy9iYWxsLWJvdW5jZS50c2AsIHJ1biB3aXRoCiAgYC0tZ2FtZSBiYWxsLWJvdW5jZSAtLW1pbnV0ZXMgMTVgIGZvciB0aGUgZmlyc3QgcnVuLiBKRVYgYXNrcyB0aGUKICBleGFjdCBxdWVzdGlvbnMgaW4gYGRvY3MvSlVTVFBMQVkubWRgIMKnNS4yOyBzaG90cyBhcmUgc3dpcGVzIGZyb20KICB0aGUgbGF1bmNoZXIgdG8gdGhlIGFpbSBwb2ludCAoY29uZmlkZW5jZSDiiaUgMC43MCBvciBzdG9wKTsgYWRzIGFyZQogIGNsb3NlZCBvbmx5IHZpYSBhIGNvbmZpZGVudCBCb3ggaGl0IG9uIHRoZSBYLgotICoqRmlyc3QgY2FzaC1vdXQgbmVlZHMgRGVyZWsncyBmYWNlIHNjYW4qKiAoaWYgYXNrZWQpIOKAlCBpdCBjYW5ub3QgYmUKICBhdXRvbWF0ZWQsIGFuZCBhbiBlbXVsYXRvciB3aXRoIG5vIGNhbWVyYSBtYXkgZmFpbCBpdC4gRG8gdGhlIGZpcnN0CiAgY2FzaC1vdXQgb24gYSByZWFsIGRldmljZSBpZiBpdCBkb2VzLgoKIyMgVGhlIGhvbmVzdCB2ZXJkaWN0IGZpcnN0IOKAlCByZWFkIHRoaXMgYmVmb3JlIGJ1aWxkaW5nCgoxLiAqKk1vc3QgcmV3YXJkLWdhbWUgYXBwcyBkZXRlY3QgZW11bGF0b3JzIGFuZCB3aWxsIG5vdCBwYXkuKiogVGhleSBjaGVjawogICBQbGF5IEludGVncml0eSAoYE1FRVRTX0RFVklDRV9JTlRFR1JJVFlgIOKAlCBhIGdlbnVpbmUsIGNlcnRpZmllZCBwaHlzaWNhbAogICBkZXZpY2UpLiBBbiBlbXVsYXRvciBkb2VzIG5vdCBwYXNzIGl0LiBNYW55IHJld2FyZCBhcHBzIHJlZnVzZSB0byBsYXVuY2gKICAgb24gYW4gZW11bGF0b3IgYXQgYWxsOyB0aGUgcmVzdCB0eXBpY2FsbHkgbGV0IHRoZSBiYWxhbmNlIHJpc2UgYW5kIHRoZW4KICAgdm9pZCBpdCBhdCBjYXNoLW91dCwgb3IgYmFuIHRoZSBhY2NvdW50L2RldmljZS4gRGV0ZWN0aW9uIHNpZ25hbHMgaW5jbHVkZToKICAgZW11bGF0b3IgaGFyZHdhcmUgZmluZ2VycHJpbnRzLCBubyB0b3VjaHNjcmVlbiB0ZWxlbWV0cnksIHBlcmZlY3RseQogICByZWd1bGFyIHRhcCBpbnRlcnZhbHMsIGlkZW50aWNhbCB0YXAgY29vcmRpbmF0ZXMsIERldmVsb3BlciBPcHRpb25zIC8gVVNCCiAgIGRlYnVnZ2luZyBvbiwgYWNjZXNzaWJpbGl0eS1zZXJ2aWNlIGlucHV0LCByb290ZWQvbW9kaWZpZWQgc3lzdGVtLCBhbmQKICAgaW1wb3NzaWJsZSBzZXNzaW9uIGxlbmd0aHMuCjIuICoqQXV0b21hdGluZyBnYW1lcGxheSB2aW9sYXRlcyB0aGUgVG9TIG9mIGVzc2VudGlhbGx5IGV2ZXJ5IHJld2FyZCBhcHAuKioKICAgU3RhbmRhcmQgb3V0Y29tZTogYWNjb3VudCBmbGFnZ2VkLCBhY2NydWVkIGJhbGFuY2Ugdm9pZGVkIGJlZm9yZSBwYXlvdXQsCiAgIGRldmljZSAvIGFkdmVydGlzaW5nIElEIGJsb2NrZWQuIERvIG5vdCBhdXRvbWF0ZSBhIGdhbWUgeW91IGhhdmUgcmVhbAogICBtb25leSBvciBhIHJlYWwgYWNjb3VudCBpbi4KMy4gKipUaGUgcGF5IGlzIHRpbnkgZXZlbiB3aGVuIGl0IHdvcmtzLioqIEEgJDIwIG1pbmltdW0gY2FzaC1vdXQgcmVhY2hlZCBpbgogICB+NDAgaG91cnMgb2YgcGxheSBpcyByb3VnaGx5ICQwLjUwL2hvdXIuIEF1dG9tYXRpb24gZG9lcyBub3QgcmFpc2UgdGhhdAogICBjZWlsaW5nIOKAlCBpdCBtdWx0aXBsaWVzIGEgbmVhci16ZXJvIG51bWJlci4KNC4gKipXaGF0IHRoaXMgc2NhZmZvbGQgSVMgZ29vZCBmb3I6KiogbGVhcm5pbmcgQW5kcm9pZCBhdXRvbWF0aW9uLCB0ZXN0aW5nCiAgIHlvdXIgb3duIGdhbWVzIC8gYXBwcywgYW5kIHBsYXlpbmcgZ2FtZXMgdGhhdCBzaGlwIGFuIG9mZmljaWFsIGlkbGUgb3IKICAgYXV0by1iYXR0bGUgbW9kZSAoYXV0b21hdGlvbiB0aGF0IGlzIGFsbG93ZWQgbGl2ZXMgaW5zaWRlIHRob3NlIGdhbWVzKS4KICAgVXNlIGl0IGFzIGEgdGVzdCByaWcsIG5vdCBhcyBpbmNvbWUuIERvIG5vdCBjb3VudCBvbiBpdCBmb3IgJDEwMC9kYXkuCjUuICoqU2FmZXR5OioqIG9ubHkgaW5zdGFsbCBnYW1lcyBmcm9tIEdvb2dsZSBQbGF5LiBOZXZlciBpbnN0YWxsIG1vZGlmaWVkCiAgIEFQS3MgZnJvbSBvdXRzaWRlIFBsYXkg4oCUIHRoZXkgYXJlIGEgY29tbW9uIG1hbHdhcmUgdmVjdG9yIChjcmVkZW50aWFsCiAgIHN0ZWFsZXJzLCBvdmVybGF5IGF0dGFja3MpLiBOZXZlciBnaXZlIGFuIGF1dG8tY2xpY2tlciAvIG1hY3JvIGFwcAogICBhY2Nlc3NpYmlsaXR5IHBlcm1pc3Npb24gb24gYSBwaG9uZSB5b3UgYmFuayBvbi4gTmV2ZXIgc2hhcmUgYSBzZWVkCiAgIHBocmFzZSwgcHJpdmF0ZSBrZXksIG9yIHBheSB0byAidW5sb2NrIiBhIHBheW91dC4KCiMjIFdoaWNoIGVtdWxhdG9yIHVuZGVyIFBvZG1hbj8KCnwgT3B0aW9uIHwgV2hhdCBpdCBpcyB8IFBvZG1hbj8gfCBCZXN0IGZvciB8IFdlYWtuZXNzIGZvciByZXdhcmQgZ2FtZXMgfAp8LS0tfC0tLXwtLS18LS0tfC0tLXwKfCAqKmJ1ZHRtby9kb2NrZXItYW5kcm9pZCoqIChSRUNPTU1FTkRFRCkgfCBGdWxsIEFuZHJvaWQgZW11bGF0b3IgKEFWRCkgaW4gYSBjb250YWluZXIsIG5vVk5DIHdlYiBVSSAoOjYwODApLCBBREIgKDo1NTU1KSwgb3B0aW9uYWwgQXBwaXVtICg6NDcyMykgfCBZZXMsIHdpdGggYC0tcHJpdmlsZWdlZCAtLWRldmljZSAvZGV2L2t2bWAgfCBSZWFsIGVtdWxhdG9yLCBQbGF5IFN0b3JlIGluIHNvbWUgaW1hZ2VzLCBzY3JlZW4geW91IGNhbiB3YXRjaCwgQXBwaXVtIGJ1aWx0IGluIHwgTmVlZHMgS1ZNICsgTGludXggaG9zdDsgc3RpbGwgYW4gZW11bGF0b3Ig4oCUIFBsYXkgSW50ZWdyaXR5IGZhaWxzIHwKfCAqKnJlZHJvaWQqKiB8IEFuZHJvaWQgaW4gYSBjb250YWluZXIgKEFJQyksIEdQVS1hY2NlbGVyYXRlZCwgQURCICg6NTU1NSksIHNjcmNweSB8IFllcywgYC0tcHJpdmlsZWdlZGAsIG5lZWRzIGJpbmRlci9hc2htZW0ga2VybmVsIG1vZHVsZXMgfCBMaWdodCwgbWFueSBpbnN0YW5jZXMsIGdvb2QgZm9yIGF1dG9tYXRpb24gdGVzdGluZyB8IE5vIFBsYXkgU3RvcmUgYnkgZGVmYXVsdCwgbm8gR29vZ2xlIGNlcnRpZmljYXRpb24sIG1vc3QgZ2FtZXMgYXJlIEFSTS1vbmx5IHNvIG5lZWQgSG91ZGluaS9OREsgdHJhbnNsYXRpb247IHdvcnN0IFBsYXkgSW50ZWdyaXR5IHN0b3J5IHwKfCAqKldheWRyb2lkKiogfCBBbmRyb2lkIGluIGFuIExYQyBjb250YWluZXIgb24gdGhlIGhvc3Qga2VybmVsLCBuZWFyLW5hdGl2ZSB8IE5vIOKAlCBub3QgYSBQb2RtYW4gY29udGFpbmVyOyBMaW51eCBkZXNrdG9wIG9ubHkgfCBMaWdodGVzdCwgZmFzdGVzdCBvbiBhIExpbnV4IGRlc2t0b3AgfCBOb3QgUG9kbWFuLCBuZWVkcyBXYXlsYW5kIChvciBuZXN0ZWQgV2VzdG9uIG9uIFgxMSksIHNhbWUgaW50ZWdyaXR5IHByb2JsZW0gfAp8ICoqQW5ib3ggQ2xvdWQqKiB8IENhbm9uaWNhbCdzIGNvbW1lcmNpYWwgQW5kcm9pZC1pbi1jbG91ZCB8IE5vIChjb21tZXJjaWFsIHNlcnZpY2UpIHwgRW50ZXJwcmlzZSBkZXZpY2UgZmFybSB8IFBhaWQsIG5vdCBhIERJWSBQb2RtYW4gYnVpbGQgfAoKKipSZWNvbW1lbmRhdGlvbjogYnVkdG1vL2RvY2tlci1hbmRyb2lkLCBBbmRyb2lkIDExIGltYWdlCmBidWR0bW8vZG9ja2VyLWFuZHJvaWQ6ZW11bGF0b3JfMTEuMGAsIHVuZGVyIFBvZG1hbi4qKiBJdCBpcyB0aGUgb25seSBvcHRpb24KaGVyZSB0aGF0IGdpdmVzIHlvdSBhIHJlYWwgZW11bGF0b3IgKyBhIHdhdGNoYWJsZSBzY3JlZW4gKyBBREIgKyBBcHBpdW0gaW4Kb25lIGNvbnRhaW5lciwgYW5kIGl0IGlzIHRoZSBvbmUgd2l0aCBkb2N1bWVudGVkIFBvZG1hbi1jb21wYXRpYmxlIHJ1bgpjb21tYW5kcy4gUmVkcm9pZCBpcyB0aGUgZmFsbGJhY2sgaWYgeW91IHdhbnQgbWFueSBsaWdodHdlaWdodCBpbnN0YW5jZXMgZm9yCnRlc3RpbmcgeW91ciBvd24gYXBwcy4KCiMjIEhvc3QgcmVxdWlyZW1lbnRzIOKAlCBwbGFpbmx5CgotICoqT1M6IExpbnV4IGlzIHJlcXVpcmVkIGZvciB0aGUgcmVhbCB0aGluZy4qKiBQb2RtYW4gb24gV2luZG93cy9tYWNPUyBydW5zCiAgY29udGFpbmVycyBpbnNpZGUgYSBQb2RtYW4gbWFjaGluZSBWTS4gVGhhdCBWTSBoYXMgbm8gYC9kZXYva3ZtYCB0byBwYXNzCiAgdGhyb3VnaCwgc28gdGhlIGVtdWxhdG9yIGZhbGxzIGJhY2sgdG8gc29mdHdhcmUgcmVuZGVyaW5nIChUQ0cpIGFuZCBpcwogIGV4dHJlbWVseSBzbG93LCBvciBmYWlscyB0byBib290LiBPbiBXaW5kb3dzL21hY09TLCBydW4gYSBMaW51eCBWTQogIChVYnVudHUgMjIuMDQrKSB3aXRoIG5lc3RlZCB2aXJ0dWFsaXphdGlvbiBlbmFibGVkLCBhbmQgcnVuIFBvZG1hbiBpbnNpZGUKICB0aGF0IFZNLiBEZXJlayBoYXMgdGhyZWUgY29tcHV0ZXJzIOKAlCBwaWNrIHRoZSBvbmUgdGhhdCBjYW4gcnVuIExpbnV4LCBvcgogIGluc3RhbGwgVWJ1bnR1IGluIGEgVk0gb24gb25lIG9mIHRoZW0uCi0gKipDUFU6KiogSW50ZWwgVlQteCAoYHZteGApIG9yIEFNRC1WIChgc3ZtYCksIGVuYWJsZWQgaW4gQklPUy9VRUZJLgogIENoZWNrOiBgZ3JlcCAtRSAndm14fHN2bScgL3Byb2MvY3B1aW5mb2Ag4oCUIGlmIGl0IHByaW50cyBub3RoaW5nLCBzdG9wLgotICoqS1ZNOioqIGAvZGV2L2t2bWAgbXVzdCBleGlzdCBhbmQgYmUgcmVhZGFibGUuIENoZWNrOiBgbHMgLWwgL2Rldi9rdm1gCiAgYW5kIGBrdm0tb2tgLiBBZGQgeW91cnNlbGYgdG8gdGhlIGdyb3VwOiBgc3VkbyB1c2VybW9kIC1hRyBrdm0gJFVTRVJgCiAgKGxvZyBvdXQvaW4gYWZ0ZXIpLgotICoqUkFNIC8gZGlzazoqKiBhdCBsZWFzdCA4IEdCIFJBTSBmcmVlIGZvciB0aGUgZW11bGF0b3IsIDQgQ1BVIGNvcmVzLAogIDUwIEdCIGZyZWUgZGlzay4gVGhlIGRvY2tlci1hbmRyb2lkIGltYWdlIGlzIHNldmVyYWwgR0IuCi0gKipQb2RtYW46KiogNC54Ky4gUm9vdGxlc3MgUG9kbWFuIGNhbiBydW4gdGhpcywgYnV0IHRoZSBlbXVsYXRvciBjb250YWluZXIKICBuZWVkcyBgLS1wcml2aWxlZ2VkYCBhbmQgYC0tZGV2aWNlIC9kZXYva3ZtYCDigJQgdGhhdCBpcyB0aGUgb25lIHBsYWNlCiAgcm9vdGxlc3Mgc3RvcHMgYmVpbmcgInVucHJpdmlsZWdlZCIuIFRoYXQgaXMgZXhwZWN0ZWQgYW5kIGRvY3VtZW50ZWQgZm9yCiAgYm90aCByZWRyb2lkIGFuZCBkb2NrZXItYW5kcm9pZDsgZG8gbm90IHRyeSB0byB3b3JrIGFyb3VuZCBpdCBieSBydW5uaW5nCiAgdGhlIHdob2xlIHRoaW5nIGFzIHJvb3QgdW5sZXNzIHlvdSB1bmRlcnN0YW5kIHRoZSB0cmFkZS1vZmYuCi0gKipQb3J0cyBvbiBsb2NhbGhvc3Qgb25seToqKiA2MDgwIChub1ZOQyDigJQgd2F0Y2ggdGhlIHNjcmVlbiBpbiBhIGJyb3dzZXIpLAogIDU1NTUgKEFEQiksIDQ3MjMgKEFwcGl1bSwgb3B0aW9uYWwpLCA1OTAwIChuYXRpdmUgVk5DLCBvcHRpb25hbCkuCiAgRG8gbm90IGV4cG9zZSB0aGVzZSB0byB0aGUgaW50ZXJuZXQuCgojIyBMYXlvdXQKCmBgYAphbmRyb2lkLWVtdWxhdG9yLWdhbWVzLwrilJzilIDilIAgUkVBRE1FLm1kICAgICAgICAgICAgICAgICAgIyB0aGlzIGZpbGUK4pSc4pSA4pSAIGNvbXBvc2UueWFtbCAgICAgICAgICAgICAgICMgcG9kbWFuIGNvbXBvc2U6IGVtdWxhdG9yICsgYXV0b21hdGlvbgrilJzilIDilIAgQ29udGFpbmVyZmlsZSAgICAgICAgICAgICAgIyBhdXRvbWF0aW9uIGltYWdlIChOb2RlIDIwICsgYWRiICsgVHlwZVNjcmlwdCkK4pSc4pSA4pSAIGRvY3MvCuKUgiAgIOKUnOKUgOKUgCBUWVBFU0FGRS5tZCAgICAgICAgICAgICMgZnVsbCBKRVYgQVBJLCBwcmljaW5nL2xpbWl0cywga2V5IGhhbmRsaW5nCuKUgiAgIOKUlOKUgOKUgCBKVVNUUExBWS5tZCAgICAgICAgICAgICMgaW50cmljYXRlIEp1c3RQbGF5ICsgQmFsbCBCb3VuY2UgZ3VpZGUK4pSc4pSA4pSAIC5lbnYuZXhhbXBsZSAgICAgICAgICAgICAgICMgY29weSB0byAuZW52IChHQU1FX1BBQ0tBR0UsIEpVU1RQTEFZX1BBQ0tBR0UsCuKUgiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICMgSlVTVFBMQVlfTE9HSU5fRU1BSUwsIFBBWVBBTF9FTUFJTCwgVFlQRVNBRkVfQVBJX0tFWSkK4pSc4pSA4pSAIHNjcmlwdHMvCuKUgiAgIOKUnOKUgOKUgCBidWlsZC5zaCAgICAgICAgICAgICAgICMgcG9kbWFuIGJ1aWxkIChhdXRvbWF0aW9uIGltYWdlKQrilIIgICDilJzilIDilIAgdXAuc2ggICAgICAgICAgICAgICAgICAjIHN0YXJ0IGVtdWxhdG9yLCB3YWl0IGZvciBib290LCBjb25uZWN0IEFEQgrilIIgICDilJzilIDilIAgZG93bi5zaCAgICAgICAgICAgICAgICAjIHN0b3AgZXZlcnl0aGluZwrilIIgICDilJzilIDilIAgc3RhdHVzLnNoICAgICAgICAgICAgICAjIGVtdWxhdG9yICsgQURCIHN0YXR1cwrilIIgICDilJTilIDilIAgaW5zdGFsbC1nYW1lLnNoICAgICAgICAjIGFkYiBpbnN0YWxsIC8gUGxheSBTdG9yZSBoZWxwZXIgKHVzYWdlIG5vdGVzKQrilJTilIDilIAgYXV0b21hdGlvbi8KICAgIOKUnOKUgOKUgCBwYWNrYWdlLmpzb24gICAgICAgICAgICMgdHlwZXNjcmlwdCBvbmx5LCBubyBydW50aW1lIGRlcHMKICAgIOKUnOKUgOKUgCB0c2NvbmZpZy5qc29uICAgICAgICAgICMgc3RyaWN0OiB0cnVlCiAgICDilJTilIDilIAgc3JjLwogICAgICAgIOKUnOKUgOKUgCB0eXBlcy50cyAgICAgICAgICAgIyBzaGFyZWQgc3RyaWN0IHR5cGVzIGZvciBkZWNpc2lvbnMvYWN0aW9ucwogICAgICAgIOKUnOKUgOKUgCBhZGIudHMgICAgICAgICAgICAgIyB0eXBlZCBBREIgd3JhcHBlciAoZXhlY0ZpbGUsIG5vIHNoZWxsKQogICAgICAgIOKUnOKUgOKUgCBqZXYudHMgICAgICAgICAgICAgIyBUeXBlU2FmZSBBSSBKRVYgY2xpZW50IChQT1NUIC92MS9zeXN0ZW1vbmUpCiAgICAgICAg4pSc4pSA4pSAIGRlY2lkZS50cyAgICAgICAgICAjIHNjcmVlbnNob3QgLT4gSkVWOiBzY3JlZW4ga2luZCwgYWQ/LCBhY3Rpb24gYm94CiAgICAgICAg4pSc4pSA4pSAIGdhbWUudHMgICAgICAgICAgICAjIHNlc3Npb24gbG9vcDogSkVWIGRlY2lkZXMsIGhhcm5lc3MgZXhlY3V0ZXMKICAgICAgICDilJzilIDilIAgYWRzLnRzICAgICAgICAgICAgICMgYWQgY2xvc2UgdmlhIEpFViBCb3ggb25seSwgaHVtYW4tbGlrZSB3YWl0CiAgICAgICAg4pSc4pSA4pSAIGVhcm5pbmdzLnRzICAgICAgICAjIGVhcm5pbmdzIGxvZyAoSlNPTkwsIG5ldmVyIGEgcHJvbWlzZSkKICAgICAgICDilJzilIDilIAgY2hlY2stdHlwZXNhZmUudHMgICMgc21va2UgdGVzdCBmb3IgdGhlIEpFViBrZXkgKG5vIGdhbWUpCiAgICAgICAg4pSU4pSA4pSAIGdhbWVzLwogICAgICAgIOKUgiAgIOKUnOKUgOKUgCBleGFtcGxlLWdhbWUudHMgIyBvbmUgZXhhbXBsZSBnYW1lIHByb2ZpbGUg4oCUIGZpbGwgaW4gcmVhbCBsYWJlbHMKICAgICAgICDilIIgICDilJTilIDilIAgYmFsbC1ib3VuY2UudHMgICMgQmFsbCBCb3VuY2UgKEp1c3RQbGF5KSBwcm9maWxlICsgc3dpcGUgc2hvdAogICAgICAgIOKUlOKUgOKUgCBpbmRleC50cyAgICAgICAgICAgIyBDTEkgZW50cnk6IC0tZ2FtZSA8aWQ+IC0tbWludXRlcyA8bj4KYGBgCgojIyBIb3cgdGhlIGF1dG9tYXRlZCB0cmFjayB3b3JrcwoKMS4gYHNjcmlwdHMvYnVpbGQuc2hgIGJ1aWxkcyB0aGUgYXV0b21hdGlvbiBpbWFnZS4KMi4gYHNjcmlwdHMvdXAuc2hgIHN0YXJ0cyB0aGUgZW11bGF0b3IgY29udGFpbmVyLCB3YWl0cyBmb3IKICAgYGFkYiBzaGVsbCBnZXRwcm9wIHN5cy5ib290X2NvbXBsZXRlZGAgPSAxLCBjb25uZWN0cyBBREIgb24gOjU1NTUuCjMuIE9wZW4gaHR0cDovL2xvY2FsaG9zdDo2MDgwIGluIGEgYnJvd3NlciB0byB3YXRjaCB0aGUgc2NyZWVuIChub1ZOQykuCjQuIEluc3RhbGwgYSBnYW1lIGZyb20gUGxheSBpbnNpZGUgdGhlIGVtdWxhdG9yIChvcgogICBgc2NyaXB0cy9pbnN0YWxsLWdhbWUuc2hgIHdpdGggYW4gQVBLIHlvdSBhbHJlYWR5IG93biDigJQgUGxheSBvbmx5KS4KNS4gUnVuIHRoZSBhdXRvbWF0aW9uOiBgcG9kbWFuIGNvbXBvc2UgcnVuIGF1dG9tYXRpb24gbnBtIHJ1biBwbGF5IC0tCiAgIC0tZ2FtZSBleGFtcGxlIC0tbWludXRlcyAzMGAg4oCUIGVhY2ggdGljayBzY3JlZW5zaG90cyB0aGUgZ2FtZSwgYXNrcwogICBKRVYgd2hhdCBpcyBvbiBzY3JlZW4sIGFuZCBvbmx5IHRoZW4gdGFwcywgd2l0aCBodW1hbi1saWtlIHJhbmRvbWlzZWQKICAgdGltaW5nLiBJdCB3YXRjaGVzIGZvciBhZHMsIGNsb3NlcyB0aGVtIG9ubHkgd2hlbiBKRVYgZmluZHMgdGhlIGNsb3NlCiAgIGNvbnRyb2wgY29uZmlkZW50bHksIGFuZCBsb2dzIGVhY2ggc2Vzc2lvbiB0byBgZGF0YS9lYXJuaW5ncy5qc29ubGAuCjYuIFN0b3Agd2l0aCBgc2NyaXB0cy9kb3duLnNoYC4gQ2hlY2sgYGRhdGEvZWFybmluZ3MuanNvbmxgIGZvciB3aGF0CiAgIGFjdHVhbGx5IGhhcHBlbmVkIOKAlCB0aGF0IGxvZyBpcyB0aGUgdHJ1dGgsIG5vdCB0aGUgaW4tYXBwIGJhbGFuY2UuCgojIyBUaGUgYnJhaW46IFR5cGVTYWZlIEFJIOKAlCBKRVYgKEotRS1WKQoKQ29ycmVjdGlvbiwgRGVjIDIsIDIwMjY6ICJ0eXBlc2FmZXMiIGlzICoqbm90KiogVHlwZVNjcmlwdCB0eXBlLXNhZmV0eS4KSXQgaXMgKipUeXBlU2FmZSBBSSwgd2hpY2ggaG9zdHMgSkVWIChzcGVsbGVkIEotRS1WKSoqLiBEZXJlayBoYXMgYSBKRVYKYWNjb3VudCB3aXRoIFR5cGVTYWZlIEFJIGFuZCBhIEpFViBBUEkga2V5LiBUaGUga2V5IGlzIG5ldmVyIGFza2VkIGZvciBpbgpjaGF0IGFuZCBuZXZlciBnb2VzIGluIGFueSBmaWxlIGhlcmUg4oCUIHNlZSAiQVBJIGtleSBoYW5kbGluZyIgYmVsb3cuCgpXaGF0IEpFViBpcyAodmVyaWZpZWQgbGl2ZSBEZWMgMiwgMjAyNiBmcm9tIGRvY3MudHlwZXNhZmUuYWkpOgotIEEgaG9zdGVkICJTeXN0ZW0gT25lIiBtb2RlbC4gSXQgZG9lcyAqKm5vdCoqIGdlbmVyYXRlIHRleHQuIFlvdSBzZW5kIGEKICBgc3RhdGVgICh0ZXh0IGFuZC9vciBpbWFnZXMpIHBsdXMgdHlwZWQgYHF1ZXN0aW9uc2A7IGl0IHJldHVybnMgb25lIHR5cGVkCiAgYW5zd2VyIHBlciBxdWVzdGlvbiwgaW4gcGFyYWxsZWwsIGluIGEgc2luZ2xlIGNhbGwuCi0gT25lIGVuZHBvaW50OiBgUE9TVCBodHRwczovL2FwaS50eXBlc2FmZS5haS92MS9zeXN0ZW1vbmVgLCBtb2RlbCBhbGlhcwogIGBqZXYtbGF0ZXN0YC4gQ29uc29sZSArIFBsYXlncm91bmQ6IGNvbnNvbGUudHlwZXNhZmUuYWkuCi0gUHJpbWl0aXZlczogKipDaG9pY2UqKiAocGljayBvbmUgb3B0aW9uKSwgKipTY29yZSoqIChzY29yZSBvbiBhIHJ1YnJpYyksCiAgKipOb3VsKiogKHByb2JhYmlsaXR5IGEgc3RhdGVtZW50IGlzIHRydWUsIDDigJMxKSwgKipCb3gqKiAod2hlcmUgaXMgaXQgaW4KICB0aGlzIGltYWdlIOKAlCByZXR1cm5zIHRvcC9ib3R0b20vbGVmdC9yaWdodCArIGNvbmZpZGVuY2UpLgotIFJlcG9ydGVkIHByaWNpbmc6ICQwLjA0MiBwZXIgbWlsbGlvbiBpbnB1dCB0b2tlbnMsIG91dHB1dCBmcmVlLgogIFJlcG9ydGVkIHNwZWVkOiB+NzDigJM1MDAgbXMgcGVyIGNhbGwuIFZlcmlmeSBib3RoIG9uIGRvY3MudHlwZXNhZmUuYWkKICBiZWZvcmUgYnVkZ2V0aW5nIOKAlCBUeXBlU2FmZSdzIG93biBudW1iZXJzLCBzdGlsbCBlYXJseSBhY2Nlc3MuCi0gT2ZmaWNpYWwgU0RLczogUHl0aG9uIGB0eXBlc2FmZS1zZGtgLCBKYXZhU2NyaXB0IGBAdHlwZXNhZmUtYWkvc2RrYC4KICBUaGlzIHNjYWZmb2xkIHVzZXMgcmF3IEhUVFAgKGBmZXRjaGApIGluc3RlYWQsIHNvIHRoZXJlIGlzIG5vIFNESwogIHZlcnNpb24gdG8gZHJpZnQg4oCUIHRoZSByZXF1ZXN0IHNoYXBlIGlzIGluIGBhdXRvbWF0aW9uL3NyYy9qZXYudHNgLgoKSG93IEpFViBwbGF5cyB0aGUgZ2FtZXMgKHNlZSBgZG9jcy9UWVBFU0FGRS5tZGAgZm9yIHRoZSBmdWxsIGRlc2lnbik6Ci0gKipCb3gqKiBmaW5kcyB0aGUgYnV0dG9uOiAiV2hlcmUgaXMgdGhlIFBsYXkgYnV0dG9uIC8gQ29sbGVjdCByZXdhcmQKICBidXR0b24gLyBhZCBjbG9zZSBYIGluIHRoaXMgaW1hZ2U/IiDigJQgcmV0dXJucyBjb29yZGluYXRlcyArIGNvbmZpZGVuY2UuCi0gKipDaG9pY2UqKiBuYW1lcyB0aGUgc2NyZWVuOiBob21lIC8gZ2FtZXBsYXkgLyBhZCAvIHJld2FyZCAvCiAgbGV2ZWwtY29tcGxldGUgLyBsb2dpbiDigJQgb25lIGNhbGwsIGFsbCBxdWVzdGlvbnMgaW4gcGFyYWxsZWwuCi0gKipOb3VsKiogY2hlY2tzOiAiSXMgYW4gYWR2ZXJ0aXNlbWVudCBjdXJyZW50bHkgc2hvd2luZz8iCi0gVGhlIGhhcm5lc3Mgb25seSBhY3RzIHdoZW4gSkVWJ3MgY29uZmlkZW5jZSBpcyA+PSAwLjcwLiBCZWxvdyB0aGF0IGl0CiAgc3RvcHMgdGhlIHNlc3Npb24gYW5kIGxvZ3MgaXQg4oCUIGl0IG5ldmVyIGd1ZXNzZXMgYSB0YXAuCi0gSkVWIGNhbm5vdCBkbyBleHRlbmRlZCByZWFzb25pbmcgb3IgT0NSLCBhbmQgaXQgY2Fubm90IGdlbmVyYXRlIHRleHQuCiAgRWFjaCBxdWVzdGlvbiBtdXN0IGFzayBvbmUgc21hbGwsIHdlbGwtc2NvcGVkIHRoaW5nOyB0aGUgY29tYmluaW5nCiAgaGFwcGVucyBpbiBjb2RlLiBUaGF0IGlzIGV4YWN0bHkgd2hhdCBhIGdhbWUgc2NyZWVuIG5lZWRzLgoKV2hhdCAiRGV2IiBtZWFuczogbm8gcHJvZHVjdCBjYWxsZWQgIkRldiIgd2FzIGZvdW5kIGluIFR5cGVTYWZlJ3MgcHVibGljCmRvY3MuICJEZXYiIGhlcmUgbWVhbnMgRGVyZWsncyAqKmRldmVsb3BlciBhY2NvdW50Kiogb24gVHlwZVNhZmUgQUkKKGNvbnNvbGUudHlwZXNhZmUuYWkpIOKAlCB0aGUgYWNjb3VudCB0aGF0IGhvbGRzIGhpcyBKRVYgQVBJIGtleS4gSWYKVHlwZVNhZmUgbGF0ZXIgbmFtZXMgYSBwcm9kdWN0ICJEZXYiLCB0aGF0IHNlbnRlbmNlIHNob3VsZCBiZSBjb3JyZWN0ZWQKYWdhaW5zdCB0aGVpciBkb2NzLgoKIyMjIEFQSSBrZXkgaGFuZGxpbmcg4oCUIHJlYWQgdGhpcwoKLSBUaGUga2V5IGxpdmVzIGluICoqb25lKiogcGxhY2U6IHlvdXIgbG9jYWwgYC5lbnZgIGZpbGUuCiAgYGNwIC5lbnYuZXhhbXBsZSAuZW52YCwgdGhlbiBwdXQgeW91ciByZWFsIEpFViBrZXkgaW4gYXMKICBgVFlQRVNBRkVfQVBJX0tFWT3igKZgIGluIHRoYXQgZmlsZSBvbmx5LiBgLmVudmAgaXMgZ2l0aWdub3JlZCBhbmQgaXMKICBuZXZlciBjb21taXR0ZWQsIG5ldmVyIHB1c2hlZCwgbmV2ZXIgcGFzdGVkIGludG8gY2hhdC4KLSBgY29tcG9zZS55YW1sYCBvbmx5IHJlZmVyZW5jZXMgdGhlIHBsYWNlaG9sZGVyIGAke1RZUEVTQUZFX0FQSV9LRVk6LX1gCiAgYW5kIHBhc3NlcyBpdCBpbnRvIHRoZSBhdXRvbWF0aW9uIGNvbnRhaW5lci4gQSBQb2RtYW4gc2VjcmV0IGF0CiAgYC9ydW4vc2VjcmV0cy90eXBlc2FmZV9hcGlfa2V5YCBpcyBhbHNvIGFjY2VwdGVkIGJ5IHRoZSBjb2RlIGFzIGFuCiAgYWx0ZXJuYXRpdmUg4oCUIGAuZW52YCBpcyB0aGUgZGVmYXVsdCBkb2N1bWVudGVkIHBhdGguCi0gVGhlIGtleSBpcyBuZXZlciBwcmludGVkLCBuZXZlciBsb2dnZWQsIG5ldmVyIHdyaXR0ZW4gdG8KICBgZGF0YS9lYXJuaW5ncy5qc29ubGAsIG5ldmVyIHB1dCBpbiBhIENMSSBhcmd1bWVudCwgYW5kIG5ldmVyIGNvbW1pdHRlZC4KICBJZiBhIGtleSBldmVyIGxhbmRzIGluIGEgZmlsZSwgYSBjaGF0LCBvciBhIHB1c2hlZCBjb21taXQsIHJvdGF0ZSBpdAogIGF0IGNvbnNvbGUudHlwZXNhZmUuYWkva2V5cyBhbmQgcmVwbGFjZSBpdCBpbiB5b3VyIGAuZW52YC4KLSBUZXN0IHRoZSBrZXkgd2l0aG91dCBwbGF5aW5nIGEgZ2FtZToKICBgcG9kbWFuIGNvbXBvc2UgcnVuIC0tcm0gYXV0b21hdGlvbiBucG0gcnVuIGNoZWNrLXR5cGVzYWZlYAogIOKAlCBvbmUgdGlueSBOb3VsIGNhbGwsIHByaW50cyBvbmx5IHRoZSBhbnN3ZXIgYW5kIHRva2VuIHVzYWdlLgoKVGhlIGF1dG9tYXRpb24gaGFybmVzcyBpdHNlbGYgaXMgc3RpbGwgVHlwZVNjcmlwdCB3aXRoIGBzdHJpY3Q6IHRydWVgLApgbm9VbmNoZWNrZWRJbmRleGVkQWNjZXNzYCwgYW5kIG5vIGBhbnlgIGluIHRoZSBjb3JlLiBFdmVyeSBzY3JlZW4KY29vcmRpbmF0ZSwgZ2FtZSBhY3Rpb24sIGFuZCBlYXJuaW5ncyByZWNvcmQgaXMgYSB0eXBlZCB2YWx1ZQooYHR5cGVzLnRzYCkg4oCUIHNvIGEgbWlzdHlwZWQgZmllbGQgZmFpbHMgYXQgYnVpbGQgdGltZSAoYG5wbSBydW4gYnVpbGRgKQppbnN0ZWFkIG9mIHNpbGVudGx5IHRhcHBpbmcgdGhlIHdyb25nIGJ1dHRvbiBhdCAyIEFNLiBUaGF0IHN0cmljdG5lc3MgaXMKdGhlIGhhcm5lc3M7IEpFViBpcyB0aGUgYnJhaW4uCgojIyBOZXh0IHN0ZXBzIG9uIHlvdXIgY29tcHV0ZXIgKGNvcHktcGFzdGUpCgpgYGBiYXNoCiMgMS4gT24gYSBMaW51eCBtYWNoaW5lIC8gTGludXggVk0sIGluc3RhbGwgUG9kbWFuICsgQURCICsgTm9kZSB0b29saW5nCnN1ZG8gYXB0IHVwZGF0ZSAmJiBzdWRvIGFwdCBpbnN0YWxsIC15IHBvZG1hbiBwb2RtYW4tY29tcG9zZSBhZGIKcG9kbWFuIC0tdmVyc2lvbgoKIyAyLiBDaGVjayB2aXJ0dWFsaXphdGlvbgpncmVwIC1FICd2bXh8c3ZtJyAvcHJvYy9jcHVpbmZvIHwgaGVhZCAtMQpscyAtbCAvZGV2L2t2bQoKIyAzLiBHZXQgdGhlIHNjYWZmb2xkIChjb3B5IHRoaXMgZm9sZGVyIHRvIHRoYXQgbWFjaGluZSksIHRoZW46CmNkIGFuZHJvaWQtZW11bGF0b3ItZ2FtZXMKY3AgLmVudi5leGFtcGxlIC5lbnYgICAgICAgICMgZmlsbCBpbiBHQU1FX1BBQ0tBR0UgaWYgeW91IGhhdmUgb25lCi4vc2NyaXB0cy9idWlsZC5zaAouL3NjcmlwdHMvdXAuc2ggICAgICAgICAgICAgIyB3YWl0IGZvciAiZW11bGF0b3IgYm9vdGVkIgouL3NjcmlwdHMvc3RhdHVzLnNoCgojIDNiLiBUeXBlU2FmZSBKRVYga2V5IOKAlCBsb2NhbCAuZW52IG9ubHksIG5ldmVyIGluIGEgZmlsZSB0aGF0IGlzIGNvbW1pdHRlZC4KIyAgICAgY3AgLmVudi5leGFtcGxlIC5lbnYsIHRoZW4gcHV0IHlvdXIgcmVhbCBrZXkgaW4gLmVudiBhcyBUWVBFU0FGRV9BUElfS0VZPeKApgojICAgICBUZXN0IGl0IChvbmUgdGlueSBjYWxsLCBwcmludHMgYW5zd2VyICsgdG9rZW5zIG9ubHkpOgpwb2RtYW4gY29tcG9zZSBydW4gLS1ybSBhdXRvbWF0aW9uIG5wbSBydW4gY2hlY2stdHlwZXNhZmUKCiMgNC4gV2F0Y2ggdGhlIHNjcmVlbgojICAgIG9wZW4gaHR0cDovL2xvY2FsaG9zdDo2MDgwIGluIGEgYnJvd3NlcgoKIyA1LiBQbGF5IG9uZSBzZXNzaW9uLCBtYW51YWxseSBmaXJzdCDigJQgY29uZmlybSB0aGUgZ2FtZSBldmVuIGxhdW5jaGVzCiMgICAgb24gYW4gZW11bGF0b3IgYmVmb3JlIGF1dG9tYXRpbmcgYW55dGhpbmcuIEZvciBKdXN0UGxheSArIEJhbGwKIyAgICBCb3VuY2UsIGZvbGxvdyBkb2NzL0pVU1RQTEFZLm1kIMKnNCBpbiBvcmRlcjogaW5zdGFsbCBKdXN0UGxheQojICAgIChjb20uanVzdHBsYXkuYXBwKSBhbmQgQmFsbCBCb3VuY2UgKGNvbS5naW1pY2EuYmFsbGJvdW5jZSkgZnJvbQojICAgIFBsYXksIHNpZ24gaW50byBKdXN0UGxheSB3aXRoIGJldHRlcnlvdXJ3ZWJAZ21haWwuY29tLCBsYXVuY2ggQmFsbAojICAgIEJvdW5jZSBGUk9NIGluc2lkZSBKdXN0UGxheSwgcGxheSB+MTUgbWluIGJ5IGhhbmQsIGNvbmZpcm0gY29pbnMKIyAgICBwb3N0LiBQYXlQYWwgZW1haWwgYmF5b3Vhc3NldEBnbWFpbC5jb20gaXMgZW50ZXJlZCBieSBEZXJlayBpbiB0aGUKIyAgICBhcHAgYXQgY2FzaC1vdXQgb25seS4KCiMgNi4gT25seSB0aGVuLCBydW4gdGhlIGF1dG9tYXRpb24gZm9yIG9uZSBzaG9ydCBzZXNzaW9uOgpwb2RtYW4gY29tcG9zZSBydW4gLS1ybSBhdXRvbWF0aW9uIG5wbSBydW4gcGxheSAtLSAtLWdhbWUgYmFsbC1ib3VuY2UgLS1taW51dGVzIDE1CmNhdCBkYXRhL2Vhcm5pbmdzLmpzb25sCgojIDcuIFN0b3AKLi9zY3JpcHRzL2Rvd24uc2gKYGBgCgpJZiBzdGVwIDIgc2hvd3Mgbm8gYHZteGAvYHN2bWAsIG9yIG5vIGAvZGV2L2t2bWAsIGRvIG5vdCBwcm9jZWVkIOKAlCBlbmFibGUKdmlydHVhbGl6YXRpb24gaW4gQklPUy9VRUZJIGZpcnN0LCBvciBwaWNrIGEgZGlmZmVyZW50IG1hY2hpbmUuCgojIyBTb3VyY2VzIChEZWMgMiwgMjAyNikKCi0gcmVkcm9pZDogaHR0cHM6Ly9odWIuZG9ja2VyLmNvbS9yL2Vyc3R0L3JlZHJvaWQgYW5kCiAgaHR0cHM6Ly9kb2NzZWFyY2guYWxnb2xpYS5jb20vbWNwL2RvY3MvcmVwby9yZW1vdGUtYW5kcm9pZC9yZWRyb2lkLWRvYwotIGJ1ZHRtby9kb2NrZXItYW5kcm9pZDogaHR0cHM6Ly9kZXYudG8vdHVtZi9kb2NrZXItYW5kcm9pZC1hLWRvY2tlci1lbnZpcm9ubWVudC1mb3ItY29udHJvbGxpbmctYW5kcm9pZC1lbXVsYXRvcnMtZnJvbS1hLXdlYi1icm93c2VyLTlsZwogIGFuZCBodHRwczovL2RvY3NlYXJjaC5hbGdvbGlhLmNvbS9tY3AvZG9jcy9yZXBvL2J1ZHRtby9kb2NrZXItYW5kcm9pZAotIEVtdWxhdG9yIC8gUGxheSBJbnRlZ3JpdHkgZGV0ZWN0aW9uOgogIGh0dHBzOi8vbW9vbmV0aXguY29tL2FjYWRlbXkvdHJhZmZpYy1xdWFsaXR5L2VtdWxhdG9yLWRldmljZS1mYXJtLWRldGVjdGlvbgotIFJld2FyZC1nYW1lIGF1dG9tYXRpb24gcmVhbGl0eSBjaGVjazoKICBodHRwczovL3d3dy5hbmRyb2lkaGlyZS5jb20vYXV0b21hdGUtZmFzdGNhc2gtcGhvbmUtZ2FtZXMtYW5kcm9pZCBhbmQKICBodHRwczovL3BjZ2FtaW5ndW5pdmVyc2UuY29tL2hvdy10by1hdXRvbWF0ZS1mYXN0Y2FzaC1waG9uZS1nYW1lcy1vbi1hbmRyb2lkLTIwMjYvCi0gV2F5ZHJvaWQ6IGh0dHBzOi8vZ2l0aHViLmNvbS9FbWVyYWxkLWRldjAvd2F5ZHJvaWQtbGludXgK
+# Android Emulator Games — Podman Automated Build
+## Track for Derek Williams — Dec 2, 2026
+
+Podman-based, automated Android emulator on **your own computer** (not Muse's
+cloud browser), for playing ad-supported reward games. This is a scaffold:
+files are written and structured, **not tested on your hardware**. Nothing
+here has been run on any of your three computers.
+
+## Get it from GitHub (on any of your computers)
+
+This scaffold is prepared as a GitHub repo so it can be pulled on your
+desktop and laptops as needed. **Nothing has been pushed yet** — pushing
+happens only when you say so (`./scripts/publish.sh <repo-url>`).
+
+```bash
+# On each machine (Linux host / Linux VM — see "Host requirements" below):
+git clone https://github.com/<owner>/<repo>.git
+cd <repo>
+cp .env.example .env
+# Edit .env on THAT machine: GAME_PACKAGE, VNC_PASSWORD, TYPESAFE_API_KEY.
+# .env is gitignored — it never leaves that machine.
+podman compose up -d        # starts the emulator (automation runs on demand)
+# or, for systemd/quadlet instead of compose: see quadlet/ in this repo.
+```
+
+Config lives in `compose.yaml` (ports, device, image, env names) and in
+`.env` (values). Secrets live ONLY in the local `.env`. The compose file
+contains placeholder names only — grep it for `TYPESAFE_API_KEY` and you
+will find `${TYPESAFE_API_KEY:-}`, never a real key.
+
+## JustPlay + Ball Bounce — the first real game track
+
+Full intricate guide: [docs/JUSTPLAY.md](sandbox://workspace/android-emulator-games/docs/JUSTPLAY.md).
+Read that file in order before touching the emulator.
+
+- **JustPlay** (`com.justplay.app`, JustPlay GmbH): loyalty hub, 30+
+  games, coins convert to cash every 3 hours, PayPal / gift cards /
+  donation. Usually no minimum payout; terms allow a 3-hour gameplay
+  requirement and a face scan on first cash-out. Realistic pay
+  $1–$2/day, 8+ hours for $2–$3.
+- **Ball Bounce** (`com.gimica.ballbounce`, Gimica GmbH): brick-breaker
+  featured in JustPlay. Aim, shoot a volley, destroy numbered blocks,
+  collect white bonus balls to grow the volley. Controls are
+  tap-hold-swipe to aim, release to shoot — a drag, not a tap.
+- **Two emails, keep separate:**
+  - JustPlay login: **betteryourweb@gmail.com**
+  - PayPal payout: **bayouasset@gmail.com** — entered by Derek in the
+    JustPlay app at cash-out only. Never the login, never typed by
+    automation. No password for either is anywhere in this repo.
+- **Earning path matters:** Ball Bounce must be launched **from inside
+  JustPlay** — launching it directly from the home screen plays the
+  game but may earn no JustPlay coins. Launch JustPlay, tap Ball
+  Bounce, then automate.
+- **Automation:** `automation/src/games/ball-bounce.ts`, run with
+  `--game ball-bounce --minutes 15` for the first run. JEV asks the
+  exact questions in `docs/JUSTPLAY.md` §5.2; shots are swipes from
+  the launcher to the aim point (confidence ≥ 0.70 or stop); ads are
+  closed only via a confident Box hit on the X.
+- **First cash-out needs Derek's face scan** (if asked) — it cannot be
+  automated, and an emulator with no camera may fail it. Do the first
+  cash-out on a real device if it does.
+
+## The honest verdict first — read this before building
+
+1. **Most reward-game apps detect emulators and will not pay.** They check
+   Play Integrity (`MEETS_DEVICE_INTEGRITY` — a genuine, certified physical
+   device). An emulator does not pass it. Many reward apps refuse to launch
+   on an emulator at all; the rest typically let the balance rise and then
+   void it at cash-out, or ban the account/device. Detection signals include:
+   emulator hardware fingerprints, no touchscreen telemetry, perfectly
+   regular tap intervals, identical tap coordinates, Developer Options / USB
+   debugging on, accessibility-service input, rooted/modified system, and
+   impossible session lengths.
+2. **Automating gameplay violates the ToS of essentially every reward app.**
+   Standard outcome: account flagged, accrued balance voided before payout,
+   device / advertising ID blocked. Do not automate a game you have real
+   money or a real account in.
+3. **The pay is tiny even when it works.** A $20 minimum cash-out reached in
+   ~40 hours of play is roughly $0.50/hour. Automation does not raise that
+   ceiling — it multiplies a near-zero number.
+4. **What this scaffold IS good for:** learning Android automation, testing
+   your own games / apps, and playing games that ship an official idle or
+   auto-battle mode (automation that is allowed lives inside those games).
+   Use it as a test rig, not as income. Do not count on it for $100/day.
+5. **Safety:** only install games from Google Play. Never install modified
+   APKs from outside Play — they are a common malware vector (credential
+   stealers, overlay attacks). Never give an auto-clicker / macro app
+   accessibility permission on a phone you bank on. Never share a seed
+   phrase, private key, or pay to "unlock" a payout.
+
+## Which emulator under Podman?
+
+| Option | What it is | Podman? | Best for | Weakness for reward games |
+|---|---|---|---|---|
+| **budtmo/docker-android** (RECOMMENDED) | Full Android emulator (AVD) in a container, noVNC web UI (:6080), ADB (:5555), optional Appium (:4723) | Yes, with `--privileged --device /dev/kvm` | Real emulator, Play Store in some images, screen you can watch, Appium built in | Needs KVM + Linux host; still an emulator — Play Integrity fails |
+| **redroid** | Android in a container (AIC), GPU-accelerated, ADB (:5555), scrcpy | Yes, `--privileged`, needs binder/ashmem kernel modules | Light, many instances, good for automation testing | No Play Store by default, no Google certification, most games are ARM-only so need Houdini/NDK translation; worst Play Integrity story |
+| **Waydroid** | Android in an LXC container on the host kernel, near-native | No — not a Podman container; Linux desktop only | Lightest, fastest on a Linux desktop | Not Podman, needs Wayland (or nested Weston on X11), same integrity problem |
+| **Anbox Cloud** | Canonical's commercial Android-in-cloud | No (commercial service) | Enterprise device farm | Paid, not a DIY Podman build |
+
+**Recommendation: budtmo/docker-android, Android 11 image
+`budtmo/docker-android:emulator_11.0`, under Podman.** It is the only option
+here that gives you a real emulator + a watchable screen + ADB + Appium in
+one container, and it is the one with documented Podman-compatible run
+commands. Redroid is the fallback if you want many lightweight instances for
+testing your own apps.
+
+## Host requirements — plainly
+
+- **OS: Linux is required for the real thing.** Podman on Windows/macOS runs
+  containers inside a Podman machine VM. That VM has no `/dev/kvm` to pass
+  through, so the emulator falls back to software rendering (TCG) and is
+  extremely slow, or fails to boot. On Windows/macOS, run a Linux VM
+  (Ubuntu 22.04+) with nested virtualization enabled, and run Podman inside
+  that VM. Derek has three computers — pick the one that can run Linux, or
+  install Ubuntu in a VM on one of them.
+- **CPU:** Intel VT-x (`vmx`) or AMD-V (`svm`), enabled in BIOS/UEFI.
+  Check: `grep -E 'vmx|svm' /proc/cpuinfo` — if it prints nothing, stop.
+- **KVM:** `/dev/kvm` must exist and be readable. Check: `ls -l /dev/kvm`
+  and `kvm-ok`. Add yourself to the group: `sudo usermod -aG kvm $USER`
+  (log out/in after).
+- **RAM / disk:** at least 8 GB RAM free for the emulator, 4 CPU cores,
+  50 GB free disk. The docker-android image is several GB.
+- **Podman:** 4.x+. Rootless Podman can run this, but the emulator container
+  needs `--privileged` and `--device /dev/kvm` — that is the one place
+  rootless stops being "unprivileged". That is expected and documented for
+  both redroid and docker-android; do not try to work around it by running
+  the whole thing as root unless you understand the trade-off.
+- **Ports on localhost only:** 6080 (noVNC — watch the screen in a browser),
+  5555 (ADB), 4723 (Appium, optional), 5900 (native VNC, optional).
+  Do not expose these to the internet.
+
+## Layout
+
+```
+android-emulator-games/
+├── README.md                  # this file
+├── compose.yaml               # podman compose: emulator + automation
+├── Containerfile              # automation image (Node 20 + adb + TypeScript)
+├── docs/
+│   ├── TYPESAFE.md            # full JEV API, pricing/limits, key handling
+│   └── JUSTPLAY.md            # intricate JustPlay + Ball Bounce guide
+├── .env.example               # copy to .env (GAME_PACKAGE, JUSTPLAY_PACKAGE,
+│                              # JUSTPLAY_LOGIN_EMAIL, PAYPAL_EMAIL, TYPESAFE_API_KEY)
+├── scripts/
+│   ├── build.sh               # podman build (automation image)
+│   ├── up.sh                  # start emulator, wait for boot, connect ADB
+│   ├── down.sh                # stop everything
+│   ├── status.sh              # emulator + ADB status
+│   └── install-game.sh        # adb install / Play Store helper (usage notes)
+└── automation/
+    ├── package.json           # typescript only, no runtime deps
+    ├── tsconfig.json          # strict: true
+    └── src/
+        ├── types.ts           # shared strict types for decisions/actions
+        ├── adb.ts             # typed ADB wrapper (execFile, no shell)
+        ├── jev.ts             # TypeSafe AI JEV client (POST /v1/systemone)
+        ├── decide.ts          # screenshot -> JEV: screen kind, ad?, action box
+        ├── game.ts            # session loop: JEV decides, harness executes
+        ├── ads.ts             # ad close via JEV Box only, human-like wait
+        ├── earnings.ts        # earnings log (JSONL, never a promise)
+        ├── check-typesafe.ts  # smoke test for the JEV key (no game)
+        └── games/
+        │   ├── example-game.ts # one example game profile — fill in real labels
+        │   └── ball-bounce.ts  # Ball Bounce (JustPlay) profile + swipe shot
+        └── index.ts           # CLI entry: --game <id> --minutes <n>
+```
+
+## How the automated track works
+
+1. `scripts/build.sh` builds the automation image.
+2. `scripts/up.sh` starts the emulator container, waits for
+   `adb shell getprop sys.boot_completed` = 1, connects ADB on :5555.
+3. Open http://localhost:6080 in a browser to watch the screen (noVNC).
+4. Install a game from Play inside the emulator (or
+   `scripts/install-game.sh` with an APK you already own — Play only).
+5. Run the automation: `podman compose run automation npm run play --
+   --game example --minutes 30` — each tick screenshots the game, asks
+   JEV what is on screen, and only then taps, with human-like randomised
+   timing. It watches for ads, closes them only when JEV finds the close
+   control confidently, and logs each session to `data/earnings.jsonl`.
+6. Stop with `scripts/down.sh`. Check `data/earnings.jsonl` for what
+   actually happened — that log is the truth, not the in-app balance.
+
+## The brain: TypeSafe AI — JEV (J-E-V)
+
+Correction, Dec 2, 2026: "typesafes" is **not** TypeScript type-safety.
+It is **TypeSafe AI, which hosts JEV (spelled J-E-V)**. Derek has a JEV
+account with TypeSafe AI and a JEV API key. The key is never asked for in
+chat and never goes in any file here — see "API key handling" below.
+
+What JEV is (verified live Dec 2, 2026 from docs.typesafe.ai):
+- A hosted "System One" model. It does **not** generate text. You send a
+  `state` (text and/or images) plus typed `questions`; it returns one typed
+  answer per question, in parallel, in a single call.
+- One endpoint: `POST https://api.typesafe.ai/v1/systemone`, model alias
+  `jev-latest`. Console + Playground: console.typesafe.ai.
+- Primitives: **Choice** (pick one option), **Score** (score on a rubric),
+  **Noul** (probability a statement is true, 0–1), **Box** (where is it in
+  this image — returns top/bottom/left/right + confidence).
+- Reported pricing: $0.042 per million input tokens, output free.
+  Reported speed: ~70–500 ms per call. Verify both on docs.typesafe.ai
+  before budgeting — TypeSafe's own numbers, still early access.
+- Official SDKs: Python `typesafe-sdk`, JavaScript `@typesafe-ai/sdk`.
+  This scaffold uses raw HTTP (`fetch`) instead, so there is no SDK
+  version to drift — the request shape is in `automation/src/jev.ts`.
+
+How JEV plays the games (see `docs/TYPESAFE.md` for the full design):
+- **Box** finds the button: "Where is the Play button / Collect reward
+  button / ad close X in this image?" — returns coordinates + confidence.
+- **Choice** names the screen: home / gameplay / ad / reward /
+  level-complete / login — one call, all questions in parallel.
+- **Noul** checks: "Is an advertisement currently showing?"
+- The harness only acts when JEV's confidence is >= 0.70. Below that it
+  stops the session and logs it — it never guesses a tap.
+- JEV cannot do extended reasoning or OCR, and it cannot generate text.
+  Each question must ask one small, well-scoped thing; the combining
+  happens in code. That is exactly what a game screen needs.
+
+What "Dev" means: no product called "Dev" was found in TypeSafe's public
+docs. "Dev" here means Derek's **developer account** on TypeSafe AI
+(console.typesafe.ai) — the account that holds his JEV API key. If
+TypeSafe later names a product "Dev", that sentence should be corrected
+against their docs.
+
+### API key handling — read this
+
+- The key lives in **one** place: your local `.env` file.
+  `cp .env.example .env`, then put your real JEV key in as
+  `TYPESAFE_API_KEY=…` in that file only. `.env` is gitignored and is
+  never committed, never pushed, never pasted into chat.
+- `compose.yaml` only references the placeholder `${TYPESAFE_API_KEY:-}`
+  and passes it into the automation container. A Podman secret at
+  `/run/secrets/typesafe_api_key` is also accepted by the code as an
+  alternative — `.env` is the default documented path.
+- The key is never printed, never logged, never written to
+  `data/earnings.jsonl`, never put in a CLI argument, and never committed.
+  If a key ever lands in a file, a chat, or a pushed commit, rotate it
+  at console.typesafe.ai/keys and replace it in your `.env`.
+- Test the key without playing a game:
+  `podman compose run --rm automation npm run check-typesafe`
+  — one tiny Noul call, prints only the answer and token usage.
+
+The automation harness itself is still TypeScript with `strict: true`,
+`noUncheckedIndexedAccess`, and no `any` in the core. Every screen
+coordinate, game action, and earnings record is a typed value
+(`types.ts`) — so a mistyped field fails at build time (`npm run build`)
+instead of silently tapping the wrong button at 2 AM. That strictness is
+the harness; JEV is the brain.
+
+## Next steps on your computer (copy-paste)
+
+```bash
+# 1. On a Linux machine / Linux VM, install Podman + ADB + Node tooling
+sudo apt update && sudo apt install -y podman podman-compose adb
+podman --version
+
+# 2. Check virtualization
+grep -E 'vmx|svm' /proc/cpuinfo | head -1
+ls -l /dev/kvm
+
+# 3. Get the scaffold (copy this folder to that machine), then:
+cd android-emulator-games
+cp .env.example .env        # fill in GAME_PACKAGE if you have one
+./scripts/build.sh
+./scripts/up.sh             # wait for "emulator booted"
+./scripts/status.sh
+
+# 3b. TypeSafe JEV key — local .env only, never in a file that is committed.
+#     cp .env.example .env, then put your real key in .env as TYPESAFE_API_KEY=…
+#     Test it (one tiny call, prints answer + tokens only):
+podman compose run --rm automation npm run check-typesafe
+
+# 4. Watch the screen
+#    open http://localhost:6080 in a browser
+
+# 5. Play one session, manually first — confirm the game even launches
+#    on an emulator before automating anything. For JustPlay + Ball
+#    Bounce, follow docs/JUSTPLAY.md §4 in order: install JustPlay
+#    (com.justplay.app) and Ball Bounce (com.gimica.ballbounce) from
+#    Play, sign into JustPlay with betteryourweb@gmail.com, launch Ball
+#    Bounce FROM inside JustPlay, play ~15 min by hand, confirm coins
+#    post. PayPal email bayouasset@gmail.com is entered by Derek in the
+#    app at cash-out only.
+
+# 6. Only then, run the automation for one short session:
+podman compose run --rm automation npm run play -- --game ball-bounce --minutes 15
+cat data/earnings.jsonl
+
+# 7. Stop
+./scripts/down.sh
+```
+
+If step 2 shows no `vmx`/`svm`, or no `/dev/kvm`, do not proceed — enable
+virtualization in BIOS/UEFI first, or pick a different machine.
+
+## Sources (Dec 2, 2026)
+
+- redroid: https://hub.docker.com/r/erstt/redroid and
+  https://docsearch.algolia.com/mcp/docs/repo/remote-android/redroid-doc
+- budtmo/docker-android: https://dev.to/tumf/docker-android-a-docker-environment-for-controlling-android-emulators-from-a-web-browser-9lg
+  and https://docsearch.algolia.com/mcp/docs/repo/budtmo/docker-android
+- Emulator / Play Integrity detection:
+  https://moonetix.com/academy/traffic-quality/emulator-device-farm-detection
+- Reward-game automation reality check:
+  https://www.androidhire.com/automate-fastcash-phone-games-android and
+  https://pcgaminguniverse.com/how-to-automate-fastcash-phone-games-on-android-2026/
+- Waydroid: https://github.com/Emerald-dev0/waydroid-linux

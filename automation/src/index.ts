@@ -1,1 +1,61 @@
-LyoqCiAqIENMSSBlbnRyeS4KICogICBub2RlIGRpc3QvaW5kZXguanMgLS1nYW1lIGV4YW1wbGUgLS1taW51dGVzIDMwCiAqICAgbm9kZSBkaXN0L2luZGV4LmpzIC0taGVscAogKiBUaGUgVHlwZVNhZmUgQVBJIGtleSBpcyBOT1QgYSBDTEkgYXJndW1lbnQuIEl0IGNvbWVzIGZyb20gYSBQb2RtYW4KICogc2VjcmV0ICgvcnVuL3NlY3JldHMvdHlwZXNhZmVfYXBpX2tleSkgb3IgdGhlIFRZUEVTQUZFX0FQSV9LRVkKICogZW52aXJvbm1lbnQgdmFyaWFibGUuIFNlZSBkb2NzL1RZUEVTQUZFLm1kLgogKi8KaW1wb3J0IHsgYWRiQ29uZmlnRnJvbUVudiwgYm9vdENvbXBsZXRlZCB9IGZyb20gIi4vYWRiLmpzIjsKaW1wb3J0IHsgcnVuU2Vzc2lvbiB9IGZyb20gIi4vZ2FtZS5qcyI7CmltcG9ydCB7IEVYQU1QTEVfR0FNRSB9IGZyb20gIi4vZ2FtZXMvZXhhbXBsZS1nYW1lLmpzIjsKaW1wb3J0IHsgQkFMTF9CT1VOQ0UgfSBmcm9tICIuL2dhbWVzL2JhbGwtYm91bmNlLmpzIjsKaW1wb3J0IHsgREVGQVVMVF9QT0xJQ1ksIHR5cGUgR2FtZVByb2ZpbGUgfSBmcm9tICIuL3R5cGVzLmpzIjsKCmZ1bmN0aW9uIHVzYWdlKCk6IHZvaWQgewogIGNvbnNvbGUubG9nKCJVc2FnZTogbm9kZSBkaXN0L2luZGV4LmpzIC0tZ2FtZSA8aWQ+IC0tbWludXRlcyA8bj4iKTsKICBjb25zb2xlLmxvZygiICAtLWdhbWUgICAgR2FtZSBwcm9maWxlIGlkLiBDdXJyZW50bHk6IGV4YW1wbGUsIGJhbGwtYm91bmNlIik7CiAgY29uc29sZS5sb2coIiAgLS1taW51dGVzIFNlc3Npb24gY2FwIGluIG1pbnV0ZXMgKGRlZmF1bHQgMzAsIG1heCA2MCkiKTsKICBjb25zb2xlLmxvZygiICAtLWhlbHAgICAgU2hvdyB0aGlzIGhlbHAiKTsKICBjb25zb2xlLmxvZygiIik7CiAgY29uc29sZS5sb2coIlRoZSBUeXBlU2FmZSBBUEkga2V5IG11c3QgYmUgc3VwcGxpZWQgdmlhIFBvZG1hbiBzZWNyZXQgb3IiKTsKICBjb25zb2xlLmxvZygiVFlQRVNBRkVfQVBJX0tFWSBlbnYgdmFyIOKAlCBuZXZlciBhcyBhIENMSSBhcmd1bWVudC4iKTsKfQoKZnVuY3Rpb24gcGFyc2VBcmdzKGFyZ3Y6IHJlYWRvbmx5IHN0cmluZ1tdKTogeyBnYW1lSWQ6IHN0cmluZzsgbWludXRlczogbnVtYmVyIH0gewogIGxldCBnYW1lSWQgPSAiZXhhbXBsZSI7CiAgbGV0IG1pbnV0ZXMgPSAzMDsKICBmb3IgKGxldCBpID0gMDsgaSA8IGFyZ3YubGVuZ3RoOyBpICs9IDEpIHsKICAgIGNvbnN0IGFyZyA9IGFyZ3ZbaV07CiAgICBpZiAoYXJnID09PSAiLS1oZWxwIiB8fCBhcmcgPT09ICItaCIpIHsKICAgICAgdXNhZ2UoKTsKICAgICAgcHJvY2Vzcy5leGl0KDApOwogICAgfQogICAgaWYgKGFyZyA9PT0gIi0tZ2FtZSIgJiYgYXJndltpICsgMV0gIT09IHVuZGVmaW5lZCkgZ2FtZUlkID0gYXJndltpICsgMV0gYXMgc3RyaW5nOwogICAgaWYgKGFyZyA9PT0gIi0tbWludXRlcyIgJiYgYXJndltpICsgMV0gIT09IHVuZGVmaW5lZCkgewogICAgICBtaW51dGVzID0gTWF0aC5taW4oNjAsIE1hdGgubWF4KDEsIE51bWJlcihhcmd2W2kgKyAxXSkpKTsKICAgIH0KICB9CiAgcmV0dXJuIHsgZ2FtZUlkLCBtaW51dGVzIH07Cn0KCmFzeW5jIGZ1bmN0aW9uIG1haW4oKTogUHJvbWlzZTx2b2lkPiB7CiAgY29uc3QgeyBnYW1lSWQsIG1pbnV0ZXMgfSA9IHBhcnNlQXJncyhwcm9jZXNzLmFyZ3Yuc2xpY2UoMikpOwogIGNvbnN0IHByb2ZpbGVzOiBSZWNvcmQ8c3RyaW5nLCBHYW1lUHJvZmlsZT4gPSB7IGV4YW1wbGU6IEVYQU1QTEVfR0FNRSwgImJhbGwtYm91bmNlIjogQkFMTF9CT1VOQ0UgfTsKICBjb25zdCBwcm9maWxlID0gcHJvZmlsZXNbZ2FtZUlkXTsKICBpZiAocHJvZmlsZSA9PT0gdW5kZWZpbmVkKSB7CiAgICB0aHJvdyBuZXcgRXJyb3IoYFVua25vd24gZ2FtZSBwcm9maWxlOiAke2dhbWVJZH0uIEF2YWlsYWJsZTogJHtPYmplY3Qua2V5cyhwcm9maWxlcykuam9pbigiLCAiKX1gKTsKICB9CiAgY29uc3QgYWRiID0gYWRiQ29uZmlnRnJvbUVudigpOwogIGlmICghKGF3YWl0IGJvb3RDb21wbGV0ZWQoYWRiKSkpIHsKICAgIGNvbnNvbGUuZXJyb3IoIkVtdWxhdG9yIGlzIG5vdCBib290ZWQgb3Igbm90IHJlYWNoYWJsZSB2aWEgQURCLiBSdW4gLi9zY3JpcHRzL3VwLnNoIGZpcnN0LiIpOwogICAgcHJvY2Vzcy5leGl0KDEpOwogIH0KICBhd2FpdCBydW5TZXNzaW9uKGFkYiwgeyAuLi5wcm9maWxlLCBtYXhTZXNzaW9uTWludXRlczogbWludXRlcyB9LCBERUZBVUxUX1BPTElDWSk7CiAgY29uc29sZS5sb2coIlNlc3Npb24gZmluaXNoZWQuIFNlZSBkYXRhL2Vhcm5pbmdzLmpzb25sIGZvciB0aGUgbG9nLiIpOwp9CgptYWluKCkuY2F0Y2goKGVycjogdW5rbm93bikgPT4gewogIGNvbnNvbGUuZXJyb3IoZXJyIGluc3RhbmNlb2YgRXJyb3IgPyBlcnIubWVzc2FnZSA6IFN0cmluZyhlcnIpKTsKICBwcm9jZXNzLmV4aXQoMSk7Cn0pOwo=
+/**
+ * CLI entry.
+ *   node dist/index.js --game example --minutes 30
+ *   node dist/index.js --help
+ * The TypeSafe API key is NOT a CLI argument. It comes from a Podman
+ * secret (/run/secrets/typesafe_api_key) or the TYPESAFE_API_KEY
+ * environment variable. See docs/TYPESAFE.md.
+ */
+import { adbConfigFromEnv, bootCompleted } from "./adb.js";
+import { runSession } from "./game.js";
+import { EXAMPLE_GAME } from "./games/example-game.js";
+import { BALL_BOUNCE } from "./games/ball-bounce.js";
+import { DEFAULT_POLICY, type GameProfile } from "./types.js";
+
+function usage(): void {
+  console.log("Usage: node dist/index.js --game <id> --minutes <n>");
+  console.log("  --game    Game profile id. Currently: example, ball-bounce");
+  console.log("  --minutes Session cap in minutes (default 30, max 60)");
+  console.log("  --help    Show this help");
+  console.log("");
+  console.log("The TypeSafe API key must be supplied via Podman secret or");
+  console.log("TYPESAFE_API_KEY env var — never as a CLI argument.");
+}
+
+function parseArgs(argv: readonly string[]): { gameId: string; minutes: number } {
+  let gameId = "example";
+  let minutes = 30;
+  for (let i = 0; i < argv.length; i += 1) {
+    const arg = argv[i];
+    if (arg === "--help" || arg === "-h") {
+      usage();
+      process.exit(0);
+    }
+    if (arg === "--game" && argv[i + 1] !== undefined) gameId = argv[i + 1] as string;
+    if (arg === "--minutes" && argv[i + 1] !== undefined) {
+      minutes = Math.min(60, Math.max(1, Number(argv[i + 1])));
+    }
+  }
+  return { gameId, minutes };
+}
+
+async function main(): Promise<void> {
+  const { gameId, minutes } = parseArgs(process.argv.slice(2));
+  const profiles: Record<string, GameProfile> = { example: EXAMPLE_GAME, "ball-bounce": BALL_BOUNCE };
+  const profile = profiles[gameId];
+  if (profile === undefined) {
+    throw new Error(`Unknown game profile: ${gameId}. Available: ${Object.keys(profiles).join(", ")}`);
+  }
+  const adb = adbConfigFromEnv();
+  if (!(await bootCompleted(adb))) {
+    console.error("Emulator is not booted or not reachable via ADB. Run ./scripts/up.sh first.");
+    process.exit(1);
+  }
+  await runSession(adb, { ...profile, maxSessionMinutes: minutes }, DEFAULT_POLICY);
+  console.log("Session finished. See data/earnings.jsonl for the log.");
+}
+
+main().catch((err: unknown) => {
+  console.error(err instanceof Error ? err.message : String(err));
+  process.exit(1);
+});

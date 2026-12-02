@@ -1,1 +1,88 @@
-LyoqCiAqIEJhbGwgQm91bmNlIOKAlCBhIEp1c3RQbGF5IGZlYXR1cmVkIGdhbWUgKERlYyAyLCAyMDI2KS4KICoKICogV2hhdCBpdCBpcyAodmVyaWZpZWQgZnJvbSBHb29nbGUgUGxheSwgRGVjIDIsIDIwMjYpOgogKiAtIEJhbGwgQm91bmNlIGJ5IEp1c3RQbGF5LCBwYWNrYWdlIGBjb20uZ2ltaWNhLmJhbGxib3VuY2VgLCBkZXZlbG9wZXIKICogICBHaW1pY2EgR21iSC4gNC41IHN0YXJzLCB+MTM2SyByZXZpZXdzLCB1cGRhdGVkIE9jdCAxNCwgMjAyNi4KICogLSBCcmljay1icmVha2VyOiBhaW0sIHNob290IGEgdm9sbGV5IG9mIGJhbGxzLCBkZXN0cm95IG51bWJlcmVkIGJsb2Nrcy4KICogICBIaXQgdGhlIHdoaXRlIGJvbnVzIGJhbGxzIGhpZGRlbiBiZXR3ZWVuIGJsb2NrcyBhbmQgdGhleSBqb2luIHlvdXIKICogICBuZXh0IHZvbGxleSwgc28geW91ciBhcnNlbmFsIG9ubHkgZ3Jvd3MuICJIb3cgdG8gZWFybjogKDEpIEluc3RhbGwKICogICB0aGUgZ2FtZSAtICgyKSBQbGF5IC0gKDMpIENvbGxlY3QgY29pbnMgdG8gZWFybiEiCiAqIC0gQ29udHJvbHMgKFBsYXkgbGlzdGluZyk6ICJUYXAtSG9sZC1Td2lwZSB0byBhaW0sIHJlbGVhc2UgdG8gc2hvb3QiLgogKiAgIFRoYXQgaXMgYSBEUkFHLCBub3QgYSB0YXAg4oCUIHNlZSBzaG9vdEJhbGxCb3VuY2UoKSBiZWxvdy4gUmV2aWV3cwogKiAgIGFsc28gcmVwb3J0IGFkcyByb3VnaGx5IGV2ZXJ5IDQ1IHNlY29uZHMuCiAqCiAqIFR3byBlbWFpbHMg4oCUIGtlZXAgc2VwYXJhdGUgKERlcmVrLCBEZWMgMiwgMjAyNik6CiAqIC0gSnVzdFBsYXkgbG9naW46IGJldHRlcnlvdXJ3ZWJAZ21haWwuY29tCiAqIC0gUGF5UGFsIHBheW91dDogYmF5b3Vhc3NldEBnbWFpbC5jb20gKGVudGVyZWQgYnkgRGVyZWsgaW4gSnVzdFBsYXkKICogICBhdCBjYXNoLW91dCBvbmx5OyBuZXZlciB0eXBlZCBieSBhdXRvbWF0aW9uLCBuZXZlciB0aGUgbG9naW4pLgogKiBObyBwYXNzd29yZCBmb3IgZWl0aGVyIGVtYWlsIGlzIGFueXdoZXJlIGluIHRoaXMgcmVwby4KICoKICogQ1JJVElDQUwg4oCUIGhvdyBlYXJuaW5nIHdvcmtzIGluIEp1c3RQbGF5OgogKiAtIEJhbGwgQm91bmNlIGlzIHBsYXllZCBGT1IgSnVzdFBsYXkgY29pbnMsIGJ1dCB0aGUgY29pbnMgYXJlIG9ubHkKICogICBjcmVkaXRlZCB3aGVuIHRoZSBnYW1lIGlzIGxhdW5jaGVkIEZST00gaW5zaWRlIHRoZSBKdXN0UGxheSBhcHAKICogICAocGFja2FnZSBgY29tLmp1c3RwbGF5LmFwcGApLCBub3QgZnJvbSB0aGUgaG9tZSBzY3JlZW4gLyBsYXVuY2hlci4KICogICBKdXN0UGxheSB0cmFja3MgcGxheSB0aW1lIHRocm91Z2ggaXRzIG93biBhcHAuIExhdW5jaGluZwogKiAgIGNvbS5naW1pY2EuYmFsbGJvdW5jZSBkaXJlY3RseSB3aXRoIGBhZGIgbW9ua2V5YCB3aWxsIHBsYXkgdGhlCiAqICAgZ2FtZSwgYnV0IEp1c3RQbGF5IG1heSBub3QgY3JlZGl0IGFueSBjb2lucyBmb3IgdGhhdCBzZXNzaW9uLgogKiAtIFNvIHRoZSBlYXJuaW5nIHBhdGggaXM6IGxhdW5jaCBKdXN0UGxheSAtPiB0YXAgdGhlIEJhbGwgQm91bmNlIHRpbGUKICogICAtPiBwbGF5IEJhbGwgQm91bmNlIC0+IHJldHVybiB0byBKdXN0UGxheSB0byBjb2xsZWN0IGNvaW5zLiBUaGUKICogICBnZW5lcmljIHNlc3Npb24gbG9vcCBpbiBnYW1lLnRzIGxhdW5jaGVzIG9uZSBwYWNrYWdlIGRpcmVjdGx5OyBmb3IKICogICBCYWxsIEJvdW5jZSwgc3RhcnQgdGhlIHNlc3Npb24gb24gSnVzdFBsYXkgYW5kIHRhcCB0aHJvdWdoIHRvIHRoZQogKiAgIGdhbWUgZmlyc3QgKG1hbnVhbGx5LCBpbiB0aGUgbm9WTkMgc2NyZWVuKSwgb3IgZXh0ZW5kIHRoZSBoYXJuZXNzCiAqICAgd2l0aCBhIEp1c3RQbGF5LW5hdmlnYXRpb24gc3RlcCBiZWZvcmUgaGFuZGluZyBjb250cm9sIHRvIHRoaXMKICogICBwcm9maWxlLiBEbyBub3QgY2xhaW0gYSBkaXJlY3QgbGF1bmNoIGVhcm5zIEp1c3RQbGF5IGNvaW5zLgogKgogKiBKRVYgZGVjaXNpb24gZmxvdyBmb3IgQmFsbCBCb3VuY2UgKG9uZSBzY3JlZW5zaG90LCBvbmUgSkVWIGNhbGwpOgogKiAtIENob2ljZTogc2NyZWVuIGtpbmQg4oCUIGhvbWUgLyBnYW1lcGxheSAvIGFkIC8gcmV3YXJkIC8gbGV2ZWxfY29tcGxldGUuCiAqIC0gQm94OiAiV2hlcmUgaXMgdGhlIGJhbGwgbGF1bmNoZXIgYXQgdGhlIGJvdHRvbSBvZiB0aGUgc2NyZWVuPyIKICogICBhbmQgIldoZXJlIGlzIHRoZSBhaW0gdGFyZ2V0IOKAlCB0aGUgbnVtYmVyZWQgYmxvY2sgLyB3aGl0ZSBib251cwogKiAgIGJhbGwgdG8gaGl0PyIgSkVWIHJldHVybnMgbm9ybWFsaXNlZCBib3hlcyArIGNvbmZpZGVuY2UuCiAqIC0gTm91bDogIklzIGFuIGFkdmVydGlzZW1lbnQgY3VycmVudGx5IHNob3dpbmc/IgogKiAtIFRoZSBoYXJuZXNzIG9ubHkgc2hvb3RzIHdoZW4gQm94IGNvbmZpZGVuY2UgPj0gMC43MC4gQmVsb3cgdGhhdCBpdAogKiAgIHN0b3BzIGFuZCBsb2dzIGBzdG9wcGVkX2xvd19jb25maWRlbmNlYCDigJQgbmV2ZXIgZ3Vlc3NlcyBhIHNob3QuCiAqIC0gQSBzaG90IGlzIGEgc3dpcGUgZnJvbSB0aGUgbGF1bmNoZXIgdG93YXJkIHRoZSBhaW0gcG9pbnQKICogICAoc2hvb3RCYWxsQm91bmNlKSwgfjMwMCBtcywgd2l0aCByYW5kb21pc2VkIDEuNeKAkzQgcyBiZXR3ZWVuIHNob3RzLgogKiAgIEFkcyBhcmUgY2xvc2VkIG9ubHkgdmlhIGEgY29uZmlkZW50IEJveCBoaXQgb24gdGhlIGNsb3NlIFgsIGFmdGVyCiAqICAgYSAz4oCTNSBzIGh1bWFuLWxpa2Ugd2FpdCAoYWRzLnRzKS4gTmV2ZXIgdGFwIGFuIGFkIENUQS4KICoKICogRW11bGF0b3Igd2FybmluZyAoc2VlIFJFQURNRS5tZCAvIGRvY3MvSlVTVFBMQVkubWQpOiBKdXN0UGxheSwgbGlrZQogKiBtb3N0IHJld2FyZCBhcHBzLCBjYW4gZGV0ZWN0IGVtdWxhdG9ycyB2aWEgUGxheSBJbnRlZ3JpdHkgYW5kIG1heQogKiB2b2lkIHRoZSBiYWxhbmNlIGF0IGNhc2gtb3V0LCBhbmQgYXV0b21hdGluZyBwbGF5IHZpb2xhdGVzIGl0cyBUb1MuCiAqIFRoaXMgcHJvZmlsZSBpcyBhIHRlc3QgcmlnLiBEbyBub3QgY291bnQgb24gaXQgZm9yIGluY29tZS4KICovCmltcG9ydCB7IHN3aXBlLCB0eXBlIEFkYkNvbmZpZyB9IGZyb20gIi4uL2FkYi5qcyI7CmltcG9ydCB0eXBlIHsgR2FtZVByb2ZpbGUsIFBvaW50IH0gZnJvbSAiLi4vdHlwZXMuanMiOwoKLyoqIEp1c3RQbGF5IGl0c2VsZiDigJQgdGhlIGFwcCB0aGF0IHRyYWNrcyBwbGF5IGFuZCBwYXlzIG91dC4gKi8KZXhwb3J0IGNvbnN0IEpVU1RQTEFZX1BBQ0tBR0UgPSAiY29tLmp1c3RwbGF5LmFwcCI7CgovKiogQmFsbCBCb3VuY2UsIHRoZSBnYW1lIEp1c3RQbGF5IGZlYXR1cmVzLiAqLwpleHBvcnQgY29uc3QgQkFMTF9CT1VOQ0VfUEFDS0FHRSA9ICJjb20uZ2ltaWNhLmJhbGxib3VuY2UiOwoKZXhwb3J0IGNvbnN0IEJBTExfQk9VTkNFOiBHYW1lUHJvZmlsZSA9IHsKICBpZDogImJhbGwtYm91bmNlIiwKICBwYWNrYWdlTmFtZTogQkFMTF9CT1VOQ0VfUEFDS0FHRSwKICBwcmltYXJ5QWN0aW9uTGFiZWw6ICJiYWxsIGxhdW5jaGVyIGF0IHRoZSBib3R0b20gb2YgdGhlIHNjcmVlbiwgd2hlcmUgdGhlIGJhbGxzIHNob290IGZyb20iLAogIGFkQ2xvc2VMYWJlbDogImNsb3NlIGJ1dHRvbiwgWCBpbiBhIGNvcm5lciIsCiAgY29sbGVjdExhYmVsOiAiQ29sbGVjdCBjb2lucyBidXR0b24iLAogIC8vIE5vIGZhbGxiYWNrIHRhcHM6IGEgd3JvbmcgdGFwIGluIGEgYnJpY2stYnJlYWtlciB3YXN0ZXMgYSBzaG90IGFuZAogIC8vIGxvb2tzIGxpa2UgYSBib3QuIExlYXZlIGVtcHR5IHVudGlsIGEgaHVtYW4gaGFzIGNvbmZpcm1lZCBzYWZlIHBvaW50cy4KICBmYWxsYmFja1RhcHM6IFtdLAogIG1heFNlc3Npb25NaW51dGVzOiAzMCwKfTsKCi8qKgogKiBPbmUgQmFsbCBCb3VuY2Ugc2hvdDogZHJhZyBmcm9tIHRoZSBsYXVuY2hlciB0b3dhcmQgdGhlIGFpbSBwb2ludCBhbmQKICogcmVsZWFzZS4gYGxhdW5jaGVyYCBpcyB0aGUgYmFsbCdzIGxhdW5jaCBwb3NpdGlvbiAoYm90dG9tIGNlbnRyZSBvZgogKiB0aGUgYm9hcmQpOyBgYWltYCBpcyB0aGUgSkVWIEJveCBjZW50cmUgZm9yIHRoZSB0YXJnZXQgYmxvY2sgLyBib251cwogKiBiYWxsLiBEdXJhdGlvbiB+MzAwIG1zOyB0aGUgaGFybmVzcyBhZGRzIHJhbmRvbWlzZWQgd2FpdHMgYmV0d2VlbiBzaG90cy4KICovCmV4cG9ydCBhc3luYyBmdW5jdGlvbiBzaG9vdEJhbGxCb3VuY2UoCiAgYWRiOiBBZGJDb25maWcsCiAgbGF1bmNoZXI6IFBvaW50LAogIGFpbTogUG9pbnQsCiAgZHVyYXRpb25NcyA9IDMwMCwKKTogUHJvbWlzZTx2b2lkPiB7CiAgYXdhaXQgc3dpcGUoYWRiLCBsYXVuY2hlci54LCBsYXVuY2hlci55LCBhaW0ueCwgYWltLnksIGR1cmF0aW9uTXMpOwp9Cg==
+/**
+ * Ball Bounce — a JustPlay featured game (Dec 2, 2026).
+ *
+ * What it is (verified from Google Play, Dec 2, 2026):
+ * - Ball Bounce by JustPlay, package `com.gimica.ballbounce`, developer
+ *   Gimica GmbH. 4.5 stars, ~136K reviews, updated Oct 14, 2026.
+ * - Brick-breaker: aim, shoot a volley of balls, destroy numbered blocks.
+ *   Hit the white bonus balls hidden between blocks and they join your
+ *   next volley, so your arsenal only grows. "How to earn: (1) Install
+ *   the game - (2) Play - (3) Collect coins to earn!"
+ * - Controls (Play listing): "Tap-Hold-Swipe to aim, release to shoot".
+ *   That is a DRAG, not a tap — see shootBallBounce() below. Reviews
+ *   also report ads roughly every 45 seconds.
+ *
+ * Two emails — keep separate (Derek, Dec 2, 2026):
+ * - JustPlay login: betteryourweb@gmail.com
+ * - PayPal payout: bayouasset@gmail.com (entered by Derek in JustPlay
+ *   at cash-out only; never typed by automation, never the login).
+ * No password for either email is anywhere in this repo.
+ *
+ * CRITICAL — how earning works in JustPlay:
+ * - Ball Bounce is played FOR JustPlay coins, but the coins are only
+ *   credited when the game is launched FROM inside the JustPlay app
+ *   (package `com.justplay.app`), not from the home screen / launcher.
+ *   JustPlay tracks play time through its own app. Launching
+ *   com.gimica.ballbounce directly with `adb monkey` will play the
+ *   game, but JustPlay may not credit any coins for that session.
+ * - So the earning path is: launch JustPlay -> tap the Ball Bounce tile
+ *   -> play Ball Bounce -> return to JustPlay to collect coins. The
+ *   generic session loop in game.ts launches one package directly; for
+ *   Ball Bounce, start the session on JustPlay and tap through to the
+ *   game first (manually, in the noVNC screen), or extend the harness
+ *   with a JustPlay-navigation step before handing control to this
+ *   profile. Do not claim a direct launch earns JustPlay coins.
+ *
+ * JEV decision flow for Ball Bounce (one screenshot, one JEV call):
+ * - Choice: screen kind — home / gameplay / ad / reward / level_complete.
+ * - Box: "Where is the ball launcher at the bottom of the screen?"
+ *   and "Where is the aim target — the numbered block / white bonus
+ *   ball to hit?" JEV returns normalised boxes + confidence.
+ * - Noul: "Is an advertisement currently showing?"
+ * - The harness only shoots when Box confidence >= 0.70. Below that it
+ *   stops and logs `stopped_low_confidence` — never guesses a shot.
+ * - A shot is a swipe from the launcher toward the aim point
+ *   (shootBallBounce), ~300 ms, with randomised 1.5–4 s between shots.
+ *   Ads are closed only via a confident Box hit on the close X, after
+ *   a 3–5 s human-like wait (ads.ts). Never tap an ad CTA.
+ *
+ * Emulator warning (see README.md / docs/JUSTPLAY.md): JustPlay, like
+ * most reward apps, can detect emulators via Play Integrity and may
+ * void the balance at cash-out, and automating play violates its ToS.
+ * This profile is a test rig. Do not count on it for income.
+ */
+import { swipe, type AdbConfig } from "../adb.js";
+import type { GameProfile, Point } from "../types.js";
+
+/** JustPlay itself — the app that tracks play and pays out. */
+export const JUSTPLAY_PACKAGE = "com.justplay.app";
+
+/** Ball Bounce, the game JustPlay features. */
+export const BALL_BOUNCE_PACKAGE = "com.gimica.ballbounce";
+
+export const BALL_BOUNCE: GameProfile = {
+  id: "ball-bounce",
+  packageName: BALL_BOUNCE_PACKAGE,
+  primaryActionLabel: "ball launcher at the bottom of the screen, where the balls shoot from",
+  adCloseLabel: "close button, X in a corner",
+  collectLabel: "Collect coins button",
+  // No fallback taps: a wrong tap in a brick-breaker wastes a shot and
+  // looks like a bot. Leave empty until a human has confirmed safe points.
+  fallbackTaps: [],
+  maxSessionMinutes: 30,
+};
+
+/**
+ * One Ball Bounce shot: drag from the launcher toward the aim point and
+ * release. `launcher` is the ball's launch position (bottom centre of
+ * the board); `aim` is the JEV Box centre for the target block / bonus
+ * ball. Duration ~300 ms; the harness adds randomised waits between shots.
+ */
+export async function shootBallBounce(
+  adb: AdbConfig,
+  launcher: Point,
+  aim: Point,
+  durationMs = 300,
+): Promise<void> {
+  await swipe(adb, launcher.x, launcher.y, aim.x, aim.y, durationMs);
+}

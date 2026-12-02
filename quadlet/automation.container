@@ -1,0 +1,26 @@
+# Quadlet equivalent of the automation service in compose.yaml.
+# The image must be built first: ./scripts/build.sh
+# (quadlet does not build images; build with Podman, then start this unit.)
+# The JEV API key comes from the EnvironmentFile (.env copy) as
+# TYPESAFE_API_KEY — never hard-code it here.
+[Unit]
+Description=Game automation (TypeSafe JEV decisions + ADB) for the Android emulator
+After=android-emulator.service
+Requires=android-emulator.service
+
+[Container]
+Image=localhost/game-automation:latest
+ContainerName=game-automation
+EnvironmentFile=%h/.config/containers/systemd/android-emulator-games.env
+Environment=ADB_HOST=android-emulator
+Environment=ADB_PORT=5555
+# EDIT THIS PATH to where you cloned the repo on that machine, e.g.
+# %h/workspace/android-emulator-games/data — it must match the clone.
+Volume=%h/workspace/android-emulator-games/data:/app/data
+Network=games.network
+
+[Service]
+Restart=no
+
+[Install]
+WantedBy=default.target
